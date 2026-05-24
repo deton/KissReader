@@ -1,0 +1,7 @@
+        <div class="footer">
+            <p>
+                Powered by <a href="http://www.hyuki.com/kissreader/">KissReader</a> <DRIVER_VERSION>.
+            </p>
+        </div>
+    </body>
+</html>

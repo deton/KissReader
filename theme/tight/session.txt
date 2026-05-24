@@ -1,0 +1,13 @@
+<INCLUDE header.txt>
+<p>
+<a href="index.html">Index</a> &gt; <HTML_TITLE>
+</p>
+<LOOP SITE_LIST>
+    <h2><a href="<SITE_LINK>"><SITE_TITLE></a></h2>
+    <p class="item_list">
+        <LOOP ITEM_LIST>
+            <a title="<ITEM_DESCRIPTION>" href="<ITEM_LINK>"><ITEM_TITLE></a> |
+        </LOOP>
+    </p>
+</LOOP>
+<INCLUDE footer.txt>

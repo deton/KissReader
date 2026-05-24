@@ -1,0 +1,51 @@
+<INCLUDE header.txt>
+<p>
+<a href="index.html">Index</a> &gt; <HTML_TITLE>
+</p>
+
+<div class="right">
+    <div id="list">
+        <h2>Updated Site List</h2>
+        <ul>
+            <LOOP SITE_LIST>
+                <li><a href="#i<SITE_ID>"><SITE_TITLE></a> (<ITEM_NUM>)</li>
+            </LOOP>
+            <IF ERROR_RSS_LIST>
+                <li><a href="#error_rss_list">Error RSS List</a> (<ERROR_RSS_NUM>)</li>
+            </IF>
+            <IF DEBUG_OUTPUT>
+                <li><a href="#debug_output">Debug Output</a></li>
+            </IF>
+        </ul>
+    </div>
+</div>
+
+<LOOP SITE_LIST>
+    <h2><a title="<SITE_DESCRIPTION>" name="i<SITE_ID>" id="i<SITE_ID>" href="<SITE_LINK>"><SITE_TITLE></a> (<a href="<SITE_RSS>">RSS</a>)</h2>
+    <ul>
+        <LOOP ITEM_LIST>
+            <li>
+                <a href="<ITEM_LINK>"><ITEM_TITLE></a> <span class="item_date"><ITEM_DATE></span>
+                <div class="item_content">
+                    <ITEM_CONTENT>
+                </div>
+            </li>
+        </LOOP>
+    </ul>
+</LOOP>
+
+<IF ERROR_RSS_LIST>
+    <h2><a name="error_rss_list" id="error_rss_list">Error RSS List</a></h2>
+    <ul>
+        <LOOP ERROR_RSS_LIST>
+            <li><a href="<ERROR_RSS>"><ERROR_RSS></a><br /><ERROR_TYPE>: <ERROR_MESSAGE></li>
+        </LOOP>
+    </ul>
+</IF>
+
+<IF DEBUG_OUTPUT>
+    <h2><a name="debug_output" id="debug_output">Debug Output</a></h2>
+    <pre><DEBUG_OUTPUT></pre>
+</IF>
+
+<INCLUDE footer.txt>

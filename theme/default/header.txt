@@ -1,0 +1,68 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset="<HTML_ENCODING>" />
+        <meta http-equiv="content-style-type" content="text/css" />
+        <title><HTML_TITLE> - KissReader</title>
+        <link href="../css/default.css" type="text/css" rel="stylesheet" />
+        <style type="text/css">
+        </style>
+    <script language="JavaScript">
+    <!--
+        var index = new Number(0);
+        var items = new Array(
+            "top",
+            <LOOP SITE_LIST>
+                "i<SITE_ID>",
+            </LOOP>
+            "last" /* no comma */
+        );
+
+        function key_press(e) {
+            /* alert(get_keycode(e)) */
+            branch_go(get_keycode(e));
+        }
+
+        function get_keycode(e) {
+            if (document.layers) {
+                return e.which; // n4
+            } else if (document.all) {
+                return event.keyCode;  // e4, e5, e6
+            } else if (document.getElementById) {
+                return e.charCode; // n6, moz
+            }
+        }
+
+        function branch_go(ky) {
+            switch (ky) {
+            case 46 :  // '.'
+                location.hash = items[index];
+                break;
+            case 110 :  // 'n'
+                index = (index + 1) % items.length;
+                location.hash = items[index];
+                break;
+            case 112 :  // 'p'
+                index = (index - 1 + items.length) % items.length;
+                location.hash = items[index];
+                break;
+            case 60: // '<'
+                index = 0;
+                location.hash = items[index];
+                break;
+            case 62: // '>'
+                index = items.length - 1;
+                location.hash = items[index];
+                break;
+            }
+        }
+
+        function main() {
+            self.focus();
+            /* branch_go(46); // '.' */
+            document.onkeypress = key_press;
+        }
+    //-->
+    </script>
+    </head>
+    <body onload="main()">

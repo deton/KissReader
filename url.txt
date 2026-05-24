@@ -1,0 +1,6 @@
+#
+# KissReader Sample url.txt
+#
+http://www.hyuki.com/diary/rss
+http://www.hyuki.com/tf/?rss
+# http://slashdot.jp/slashdot.rss

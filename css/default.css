@@ -1,0 +1,33 @@
+body {
+    font-family: Verdana;
+    margin-right: 5%;
+    margin-left: 5%;
+    background-color: white;
+    color: black;
+    line-height: 140%;
+}
+h1 {
+	font-weight: normal;
+    background-color: #eee;
+    padding: .5em;
+}
+h2 {
+	font-weight: normal;
+    background-color: #eee;
+    padding: .5em;
+}
+.footer {
+	text-align: right;
+}
+.item_date {
+	color: #666;
+	font-size: xx-small;
+}
+.item_content {
+	margin-left: 2em;
+	margin-bottom: .2em;
+	padding: .1em;
+}
+.item_header {
+	font-weight: bold;
+}

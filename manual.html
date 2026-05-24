@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="Shift_JIS"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS" />
+    <meta http-equiv="content-style-type" content="text/css" />
+    <link rev="made" href="mailto:hyuki@hyuki.com" />
+    <link rel="index" href="manual.html" />
+    <style type="text/css">
+h2.section {
+    margin-top: 3em;
+    border-bottom: #66cc66 2px double;
+    padding: .5ex .5ex .5ex .5ex;
+}
+h3 {
+    margin-top: 3em;
+    border-bottom: #ccff99 1px solid;
+    padding: .5ex .5ex .5ex .5ex;
+}
+body {
+    font-family: Verdana;
+    margin-right: 8%;
+    margin-left: 8%;
+    background-color: white;
+    color: black;
+}
+li, p {
+    line-height: 140%;
+}
+p {
+    margin-left: 1.0ex;
+}
+pre, ul {
+    line-height: 120%;
+}
+em {
+    font-weight: bold;
+    font-style: normal;
+}
+strong {
+    color: #f00;
+    background-color: transparent;
+    font-weight: bold;
+}
+a {
+}
+p a {
+}
+a:hover {
+    color: #66cc66;
+    background-color: #ffffcc;
+}
+a[name]:hover {
+    color: black;
+    background-color: white;
+}
+.titles {
+    margin: .1em 0 0 0;
+    padding: .3em 0 .3em .5em;
+    color: black;
+    background-color: transparent;
+}
+.title {
+    margin: 3ex 0 1ex 0;
+    font-size: 200%;
+    text-align: center;
+}
+.subtitle {
+    margin: 0 0 1ex 0;
+    font-size: 150%;
+    text-align: center;
+    font-weight: normal;
+    color: black;
+    background-color: transparent;
+}
+.logo {
+    text-align: center;
+}
+.author {
+    margin: 3ex 0 1ex 0;
+    font-size: 120%;
+    text-align: center;
+    font-weight: normal;
+}
+.summary {
+    margin: 3ex 20% 1ex 20%;
+    padding: 1em 1em 1em 1em;
+    color: black;
+    background-color: #ffffcc;
+    border: #ccff99 3px double;
+}
+.navi {
+    text-align: center;
+}
+.pathnavigation {
+    color: black;
+    padding: .3em 0 .3em .5em;
+    background-color: #ccff99;
+}
+strong.here {
+    color: black;
+    background-color: transparent;
+    font-weight: bold;
+}
+.footer {
+    margin-top: 3em;
+    padding-top: 1em;
+}
+.bottom {
+    text-align: right;
+}
+.display {
+    margin: 0 1em 0 1em;
+    padding: .5em 1em .5em 1em;
+    border: #ccff99 1px solid;
+    background-color: #ffffcc;
+    color: black;
+}
+.female {
+    color: #930;
+    background-color: transparent;
+}
+.male {
+    color: #093;
+    background-color: transparent;
+}
+.unknown {
+    color: #333;
+    background-color: transparent;
+}
+.reply {
+    margin-left: 10%;
+}
+.bible {
+    color: #c00;
+    background-color: transparent;
+}
+hr {
+    color: white;
+    border-top: #66cc66 2px solid;
+}
+li, p {
+    line-height: 140%;
+}
+p {
+    margin-left: 1.0ex;
+}
+pre, ul {
+    line-height: 120%;
+}
+pre {
+    font-family: "Courier New", monospace;
+}
+em {
+    font-weight: bold;
+    font-style: normal;
+}
+strong {
+    color: #f00;
+    background-color: transparent;
+    font-weight: bold;
+}
+    </style>
+    <title>KissReaderユーザーズマニュアル</title>
+</head>
+<body>
+<div class="pathnavigation">
+    <a title="結城浩Webページトップ" href="http://www.hyuki.com/">ホーム</a> ＞
+    <a href="http://www.hyuki.com/kissreader/">KissReader</a> ＞
+    <strong class="here">KissReaderユーザーズマニュアル</strong>
+</div>
+<div class="titles">
+    <h1 class="title">KissReaderユーザーズマニュアル</h1>
+    <p class="author">結城浩</p>
+</div>
+<p class="summary">
+KissReaderのユーザーズマニュアルです。
+このマニュアルは、配布ファイルにも同梱されています。
+最新版は
+<a href="http://www.hyuki.com/kissreader/manual.html">「KissReaderのユーザーズマニュアル（最新版）」</a>にあります。
+</p>
+
+<div class="body"> <!-- class_body -->
+
+<h2 class="section"><a name="mokuji" id="mokuji">目次</a></h2>
+<ul><li>
+<a href="#intro">はじめに</a>
+</li>
+<li>
+<a href="#download">最新版のダウンロード</a>
+</li>
+<li>
+<a href="#requirement">必要なもの</a>
+</li>
+<li>
+<a href="#rss_version">対応しているRSSのバージョン</a>
+</li>
+<li>
+<a href="#install">インストールと動作テスト</a>
+</li>
+<li>
+<a href="#files">ファイル一覧</a>
+</li>
+<li>
+<a href="#usage">使い方</a>
+<ul><li>
+<a href="#usage_basic">「RSS一覧ファイル」の書き方</a>
+</li>
+<li>
+<a href="#usage_command">コマンドライン</a>
+</li>
+<li>
+<a href="#usage_options">コマンドラインオプション</a>
+</li>
+<li>
+<a href="#usage_batch1">バッチファイル(1)</a>
+</li>
+<li>
+<a href="#usage_batch2">バッチファイル(2)</a>
+</li></ul></li>
+<li>
+<a href="#error">エラーの対処法</a>
+<ul><li>
+<a href="#error_duration">You execute KissReader too often.と表示される</a>
+</li>
+<li>
+<a href="#error_locate">Can't locate XML/RSS/Parser.pmというエラーが出る</a>
+</li>
+<li>
+<a href="#error_file">エラーが起きたが、原因がよくわからない</a>
+</li>
+<li>
+<a href="#error_encmap">shift_jis.encがオープンできない</a>
+</li>
+<li>
+<a href="#error_encoding">出力するHTMLのエンコーディングを変えたい</a>
+</li></ul></li>
+<li>
+<a href="#theme">テーマ作成</a>
+<ul><li>
+<a href="#theme_common">共通</a>
+</li>
+<li>
+<a href="#theme_index">index.txtで使うもの</a>
+</li>
+<li>
+<a href="#theme_session">session.txtで使うもの</a>
+</li></ul></li>
+<li>
+<a href="#server_load">サーバへの負荷軽減のために</a>
+</li>
+<li>
+<a href="#history">更新履歴</a>
+</li>
+<li>
+<a href="#links">関連リンク</a>
+</li></ul>
+<h2 class="section"><a name="intro" id="intro">はじめに</a></h2>
+<p><em>KissReader</em>（キス・リーダー）は、
+Perlで書かれたシンプルなRSSリーダーです。
+</p><p>使い方は単純。
+</p>
+<ul><li>
+巡回したいサイトの「RSS一覧」が書かれたファイルを用意しておく。
+</li>
+<li>
+KissReaderを動かす。
+</li>
+<li>
+更新されたサイトの内容がHTMLになるので、それをブラウザで読む。
+</li></ul><p>各サイトがRSSの中に本文を含めて配信している場合には、それもHTMLになります。
+ですから、KissReaderを動かして、ローカルに保存されたHTMLを、
+オフラインでゆっくり読むこともできます。
+</p><p>KissReaderが出力するHTMLは、ユーザが自由にカスタマイズできます。
+</p><p>WebベースのRSSリーダーが遅いと感じる人、
+RSSのURLをさくさく登録・コメントアウトしたいという人、
+普段コマンドラインベースで作業している人には便利です。
+GUIでなきゃやだという人には不向きです。
+</p><p>KissReaderはフリーソフトウェアです。
+ライセンスはPerlと同じです。
+</p><p>KissReaderをお使いになってみて、
+ご感想やご意見などがありましたら、
+どんなことでも構いませんので、
+ぜひ
+<a href="http://www.hyuki.com/kissreader/#feed">フィードバック</a>をお願いいたします。
+</p>
+
+<h2 class="section"><a name="download" id="download">最新版のダウンロード</a></h2>
+<p>最新版のKissReaderは、結城浩のWebサイトからダウンロードできます。
+</p>
+<ul><li>
+<a href="http://www.hyuki.com/kissreader/#download">KissReaderのダウンロード</a>
+</li></ul>
+<h2 class="section"><a name="requirement" id="requirement">必要なもの</a></h2>
+
+<p>結城はWindowsの場合しか試していません。
+他の環境で動作した方がいらっしゃいましたら、
+<a href="http://www.hyuki.com/kissreader/#feed">ぜひご連絡ください。</a></p>
+<ul><li>
+Windowsの場合
+<ul><li>
+ActivePerl 5.8.4
+(ActivePerl 5.8.4には標準でLWP::UserAgentとXML::Parserが含まれています)
+</li></ul></li>
+<li>
+それ以外の場合
+<ul><li>
+Perl 5.8.4以降
+</li>
+<li>
+LWP::UserAgent
+</li>
+<li>
+XML::Parser
+</li></ul></li></ul>
+<h2 class="section"><a name="rss_version" id="rss_version">対応しているRSSのバージョン</a></h2>
+<p>KissReaderが使っているXML::RSS::Parserモジュール(Timothy Appnelさんによる)は、
+特定のRSSのバージョンによらず、
+well-formedでRSSに似ていれば、がんばって処理しようと試みます。
+KissReaderもそれに準じた動作をします。
+RSS 0.91, 1.0, 2.0では動作しているようです。
+ATOMでは動作は確認できていません。
+</p>
+<ul><li>
+<a href="#links">関連リンク</a>
+</li></ul>
+<h2 class="section"><a name="install" id="install">インストールと動作テスト</a></h2>
+<p>0. <a href="#requirement">必要なもの</a>を用意します。
+</p><p>1. <a href="#download">ダウンロード</a>したzipファイルを展開します。
+</p><p>2. 展開すると<code class="filename"> kissXXX </code>というディレクトリが作られます。XXXはバージョン番号です。
+</p><p>3. <code class="filename"> kissXXX </code>のディレクトリに移動します。そこに<code class="filename">kissreader.pl</code>と<code class="filename">url.txt</code>があります。
+</p><p>4. コマンドラインから <em> <code class="filename"> perl kissreader.pl url.txt </code> </em> を実行します。
+これで「結城浩の日記」と「www.textfile.org」という2サイトのRSSを取得しにいきます。
+</p>
+<blockquote class="display"><pre>&gt; <em>perl kissreader.pl url.txt</em>
+Reading (1/2) http://www.hyuki.com/diary/rss
+Reading (2/2) http://www.hyuki.com/tf/?rss
+2 channels are updated.
+./html/index.html is created.
+</pre></blockquote>
+<p>5. ブラウザで <code class="filename"> ./html/index.html </code> を見ます。
+</p>
+
+<p><em>注意</em>
+</p><p>動作させると、以下のようなメッセージが出る場合があります。
+</p>
+<pre class="display">Parse error: Couldn't open encmap shift_jis.enc:No such file or directory.
+</pre>
+<p>これは<code class="filename"> /Perl/site/lib/XML/Parser/Encodings/shift_jis.enc </code>
+というファイルが存在しないために発生します。
+この対処方法については、
+<a href="#error_encmap">「shift_jis.encがオープンできないとき」</a>を参考にしてください。
+</p>
+
+<h2 class="section"><a name="files" id="files">ファイル一覧</a></h2>
+
+<pre class="display">manual.html
+    KissReaderユーザーズマニュアル
+
+kissreader.pl
+    KissReader本体
+
+url.txt
+    サンプルの「RSS一覧」（run.batで使用）
+
+news-url.txt
+    サンプルの「RSS一覧」（news.batで使用）
+
+run.bat
+    サンプルバッチファイル
+
+news.bat
+    サンプルバッチファイル
+
+lib/HTML/Template.pm
+lib/XML/RSS/Parser.pm
+lib/XML/RSS/Parser/Element.pm
+lib/XML/RSS/Parser/Feed.pm
+lib/Class/XPath.pm
+lib/Yuki/RSSReader.pm
+    使用するモジュール
+
+css/default.css
+css/tight.css
+    各テーマで使用するスタイルシート
+
+theme/default/footer.txt
+theme/default/header.txt
+theme/default/index.txt
+theme/default/session.txt
+    defaultテーマ用のテンプレートファイル
+
+theme/tight/footer.txt
+theme/tight/header.txt
+theme/tight/index.txt
+theme/tight/session.txt
+    tightテーマ用のテンプレートファイル
+</pre>
+
+<h2 class="section"><a name="usage" id="usage">使い方</a></h2>
+
+<h3 class="subsection"><a name="usage_basic" id="usage_basic">「RSS一覧ファイル」の書き方</a></h3>
+<p>KissReaderのコマンドラインで指定するファイルが「RSS一覧ファイル」になります(たとえばurl.txt)。
+</p><p>巡回したいサイトがあったら、そのRSSのURLをurl.txtに書きます。
+1行には1個のURLを書きます。行頭に#をおくとコメントになります。
+たとえば次のように書きます。
+</p>
+<pre class="display">#
+# KissReader Sample url.txt
+#
+http://www.hyuki.com/diary/rss
+http://www.hyuki.com/tf/?rss
+# http://slashdot.jp/slashdot.rss
+</pre>
+
+<h3 class="subsection"><a name="usage_command" id="usage_command">コマンドライン</a></h3>
+<p>KissReaderのコマンドラインは次のような形式です。
+</p>
+<pre class="display">perl kissreader.pl [オプション] url.txt
+</pre>
+<p>オプションの後に書いたファイル名が「RSS一覧ファイル」になります。
+このファイルを切り替えれば、別の巡回リストを作ることができます。
+</p>
+
+<h3 class="subsection"><a name="usage_options" id="usage_options">コマンドラインオプション</a></h3>
+
+<pre class="display">--version
+    バージョン番号を表示します。
+
+-d
+    デバッグ情報を表示します。
+    デフォルトはオフです。
+    ここで表示されるデバッグ情報は、
+    テンプレートの&lt;DEBUG_OUTPUT&gt;でHTMLに出力することもできます。
+
+-s status-file-name
+    ステータスファイルの名前を指定します。
+    デフォルトは &quot;_status&quot; です。
+
+-t theme-dir-name
+    テーマディレクトリの名前を指定します。
+    デフォルトは &quot;./theme/default&quot; です。
+
+-u
+    すべてのサイトを更新します。
+    デフォルトはオフです。
+
+-a user-agent-name
+    ユーザエージェント名を指定します。
+    デフォルトは &quot;KissReader/バージョン番号&quot; です。
+
+-o output-dir-name
+    HTMLファイルの出力ディレクトリを指定します。
+    デフォルトは &quot;./html&quot; です。
+
+-F
+    受信したRSSをXMLファイルとして保存します。
+    デフォルトはオフです。
+
+-C
+    ステータスファイルをクリアします。
+    デフォルトはオフです。
+
+-x expire-days
+    指定した日数以前のステータスファイルの情報をクリアします。
+    出力ディレクトリに作られたHTMLファイルはクリアしません。
+    デフォルトは&quot;0&quot;(クリアしない)です。
+
+-y proxy
+    HTTPプロキシを指定します。
+    デフォルトは&quot;&quot;(プロキシなし)です。
+
+-T seconds
+    タイムアウトの秒数を指定します。
+    デフォルトは180秒です。
+
+-D minutes
+    RSSサーバへのアクセス間隔を指定します。
+    デフォルトは30分です。
+    すぐにアクセスしたいときには -D 0 を指定します。
+
+-e encoding
+    出力HTMLのエンコーディングを指定します。
+    デフォルトは&quot;UTF-8&quot;です。
+    この値は、テンプレートの&lt;HTML_ENCODING&gt;でHTMLに出力することができます。
+</pre>
+
+<p>オプションの一覧は、<code class="filename"> perldoc kissreader.pl </code> で見ることもできます。
+</p>
+
+<h3 class="subsection"><a name="usage_batch1" id="usage_batch1">バッチファイル(1)</a></h3>
+
+<p>Windowsでは、
+同梱している <em>run.bat</em> を動作させると、
+<code class="filename"> url.txt </code>に書かれているRSSを巡回します。
+</p><p>HTMLを作成するディレクトリは<code class="filename"> ./html </code>で、
+テーマは<code class="filename"> ./theme/default </code>です。
+</p>
+<pre class="display">&gt; <em>run</em>
+Reading (1/2) http://www.hyuki.com/diary/rss
+Reading (2/2) http://www.hyuki.com/tf/?rss
+Updated sites: 2.
+./html/index.html is created.
+</pre>
+
+<h3 class="subsection"><a name="usage_batch2" id="usage_batch2">バッチファイル(2)</a></h3>
+<p>Windowsでは、
+同梱している <em>news.bat</em> を動作させると、
+<code class="filename"> news-url.txt </code>に書かれているRSSを巡回します。
+</p><p>HTMLを作成するディレクトリは<code class="filename"> ./news </code>で、
+テーマは<code class="filename"> ./theme/tight </code>です。
+</p>
+<pre class="display">&gt; <em>news</em>
+Reading (1/4) http://slashdot.jp/slashdot.rss
+Reading (2/4) http://bulknews.net/rss/rdf.cgi?NikkeiIT
+Reading (3/4) http://japan.cnet.com/rss/index.rdf
+Reading (4/4) http://www3.asahi.com/rss/index.rdf
+Updated sites: 4.
+./news/index.html is created.
+</pre>
+
+<h2 class="section"><a name="error" id="error">エラーの対処法</a></h2>
+<h3 class="subsection"><a name="error_duration" id="error_duration">You execute KissReader too often.と表示される</a></h3>
+<p>頻繁にKissReaderを起動すると、
+以下のようなメッセージが出てすぐに終了します。
+これはRSSサーバに負荷をかけないようにするためです。
+</p><p>急ぐときには-Dオプションを使って間隔を調整してください。
+すぐにアクセスするには-D0を使います。
+</p>
+
+<pre class="display">You execute KissReader too often. Please wait XX minutes more.
+Try -D0 option if you couldn't wait.
+</pre>
+
+<h3 class="subsection"><a name="error_locate" id="error_locate">Can't locate XML/RSS/Parser.pmというエラーが出る</a></h3>
+<p>以下のようなエラーになるのは、
+おそらくkissreader.plがあるディレクトリ以外から動かそうとしているときだと思います。
+</p>
+<pre class="display">Can't locate XML/RSS/Parser.pm
+Can't locate XML/RSS/Parser.pm in @INC (@INC contains: ./lib C:/Perl/lib C:/Perl/site/lib .) at ...
+BEGIN failed--compilation aborted at ...
+</pre>
+<p>これに対処するためには、kissreader.plのはじめの方にある以下の行を書き換えます。
+</p>
+<pre class="display">use lib &quot;./lib&quot;;
+</pre>
+<p>この部分を、KissReaderを展開したときにできるlibディレクトリを指すように、
+あなたの環境に合わせて指定してください。
+たとえば、次のようにします。
+</p>
+<pre class="display">use lib &quot;C:/work/kissreader/kissXXX/lib&quot;;
+</pre>
+<p>あるいは、KissReaderを展開したときにできる lib ディレクトリ以下の内容を、
+Perlのインストールディレクトリ以下にある <code class="filename">site\lib</code> 以下 (たとえば <code class="filename">C:\Perl\site\lib</code> )にコピーしてもよいです。
+</p>
+
+<h3 class="subsection"><a name="error_file" id="error_file">エラーが起きたが、原因がよくわからない</a></h3>
+<p>何かエラーが起きているのだが、原因がよく分からないときには、
+<code class="filename"> -d -F </code>というオプションをつけます。
+すると、デバッグ情報が出るとともに、取得したRSSをファイルとして保存します。
+</p><p>何度も繰り返して実行するためには、強制的に更新を行う<code class="filename"> -u </code>オプションも追加して、
+<code class="filename"> -d -F -u </code>を指定するとよいでしょう。
+このときには「RSS一覧ファイル」の中にはあまりたくさんのURLを入れないほうがよいでしょう。
+</p><p>以下の例では、
+kiss-776f502a39d7cd2f25fb23cb3631673c.xml,
+kiss-10fbf8af72973c82eafdf0a09fe2f15c.xml
+というファイルが作られています。
+</p>
+<pre class="display">&gt; <em>perl kissreader.pl -d -F -u url.txt</em>
+DEBUG: debug mode.
+DEBUG: forced update.
+DEBUG: Save every RSS as a file.
+DEBUG: Status file = [_status]
+DEBUG: Theme dir = [./theme/default]
+DEBUG: Output dir = [./html]
+DEBUG: Index file = [./html/index.html]
+DEBUG: User agent = [KissReader/X.X.X]
+DEBUG: Expire days = [0]
+DEBUG: Proxy = []
+DEBUG: Timeout seconds = [180]
+DEBUG: Duration minutes = [30]
+DEBUG: VERSION = [X.X.X]
+Reading (1/2) http://www.hyuki.com/diary/rss
+DEBUG: retrieve_rss: force update, if-modified-since is not used.
+DEBUG: retrieve_rss: HTTP GET: http://www.hyuki.com/diary/rss.
+DEBUG: retrieve_rss: <em>Save ./html/kiss-776f502a39d7cd2f25fb23cb3631673c.xml</em>.
+Reading (2/2) http://www.hyuki.com/tf/?rss
+DEBUG: retrieve_rss: force update, if-modified-since is not used.
+DEBUG: retrieve_rss: HTTP GET: http://www.hyuki.com/tf/?rss.
+DEBUG: retrieve_rss: <em>Save ./html/kiss-10fbf8af72973c82eafdf0a09fe2f15c.xml</em>.
+DEBUG: output_html: http://www.hyuki.com/diary/200412#i20041212201826 is updated.
+DEBUG: output_html: http://www.hyuki.com/diary/200412#i20041208183941 is updated.
+...
+</pre>
+<p>なお、ここで表示されるデバッグ情報のうち、
+HTMLファイルを出力する直前までのものは、
+テンプレートの特殊タグ&lt;DEBUG_OUTPUT&gt;を使って、
+HTMLに出力することもできます。
+</p>
+
+<h3 class="subsection"><a name="error_encmap" id="error_encmap">shift_jis.encがオープンできない</a></h3>
+<p>以下のようなエラーがでて実行できないときは、
+<a href="http://homepage3.nifty.com/hippo2000/perltips/xml/xmlenc.htm">「Perl XMLでencoding='Shift_JIS'や'euc-jp'を使う」</a>というページを参考にしてください。
+</p>
+<blockquote class="display"><pre>Couldn't open encmap shift_jis.enc:
+No such file or directory
+ at C:/Perl/site/lib/XML/Parser.pm line 187
+</pre></blockquote>
+
+<h3 class="subsection"><a name="error_encoding" id="error_encoding">出力するHTMLのエンコーディングを変えたい</a></h3>
+<p>出力するHTMLのエンコーディングを変えたいときには、-eオプションを使います。
+</p>
+<blockquote class="display"><pre>perl kissreader.pl -e Shift_JIS url.txt         Shift_JISにする場合
+</pre></blockquote>
+<blockquote class="display"><pre>perl kissreader.pl -e EUC-jp url.txt            EUC-jpにする場合
+</pre></blockquote>
+<p>なお、ここで指定したエンコーディング名は、
+テンプレートの特殊タグ&lt;HTML_ENCODING&gt;を使って、
+HTMLに出力することもできます。
+同梱しているテンプレートのheader.txtファイルを参照してください。
+</p>
+
+<h2 class="section"><a name="theme" id="theme">テーマ作成</a></h2>
+
+<p>KissReaderでは、
+テーマを修正することで、ページデザインを自由に変更できます。
+</p><p>アーカイブファイルには、
+defaultテーマとtightテーマの2つが同梱されていますので、
+これを元にして修正するのがよいでしょう。
+</p><p><em>defaultテーマ</em>は、RSSの本文もHTMLに含めるように作られています。
+普通はこちらを使います。
+それに対して<em>tightテーマ</em>はRSSのタイトルだけをできるだけ省スペースで
+表示するように作られています。ニュースサイトなど、タイトルに十分な情報が乗っているサイトを
+巡回する場合にはこちらのテーマが便利です。
+</p><p>各テーマは、以下のファイル群からなっています。
+</p>
+<ul><li>
+themeディレクトリ以下にあるテンプレートファイル
+<pre class="display">theme/テーマ名/index.txt        作成したHTMLの一覧ページのテンプレートです。
+theme/テーマ名/session.txt      毎回の実行で作られるHTMLページのテンプレートです。
+theme/テーマ名/header.txt       index.txt, session.txtから参照されるヘッダ部分です。
+theme/テーマ名/footer.txt       index.txt, session.txtから参照されるフッタ部分です。
+</pre>
+</li>
+<li>
+cssディレクトリ以下にあるスタイルシート
+<pre class="display">css/テーマ名.css                header.txtから参照されるスタイルシートです。
+</pre>
+</li></ul><p>自分のテーマを作るには、
+themeディレクトリ以下に自分のテーマディレクトリを作り、
+そこに theme/default の内容をすべてコピーし、それを修正するとよいでしょう。
+面倒なときには、theme/defaultの下のファイルを直接いじってもかまいません。
+</p><p>KissReaderは特に指定がなければdefaultテーマを使います。
+あるいは -t オプションで別のテーマを指定することもできます。
+</p><p>テーマを作る際に利用できる特殊タグを以下に示します。
+KissReaderを動かすと、このタグが自動的に置換されます。
+</p><p>KissReaderのテーマは、HTML::Templateモジュールの機能を利用しています。
+</p>
+
+<h3 class="subsection"><a name="theme_common" id="theme_common">共通</a></h3>
+
+<pre class="display">&lt;INCLUDE ファイル名&gt;
+    ファイルの内容を取り込むときに使います。
+    ヘッダ・フッタなどを共通化したいときに使います。
+
+&lt;LOOP 名前&gt;
+    ...
+&lt;/LOOP&gt;
+    繰り返し処理を行うときに使います。
+    「名前」のところにはHTML_LISTまたはSITE_LISTを指定します。
+
+&lt;IF 名前&gt;
+    ...
+&lt;ELSE&gt;
+    ...
+&lt;/IF&gt;
+    条件処理を行うときに使います。
+    &lt;ELSE&gt;は省略できます。
+    「名前」のところには、SITE_LIST, ERROR_RSS_LIST, DEBUG_OUTPUTを指定します。
+
+&lt;HTML_ENCODING&gt;
+    出力のエンコーディングになります。
+    デフォルトはUTF-8で、-eオプションで変更できます。
+
+&lt;DEBUG_OUTPUT&gt;
+    -dオプションをつけたときのデバッグ出力になります。
+    改行で区切られるので&lt;pre&gt;...&lt;/pre&gt;で囲む必要があります。
+
+&lt;DRIVER_VERSION&gt;
+    KissReaderのバージョン番号になります。
+</pre>
+
+<h3 class="subsection"><a name="theme_index" id="theme_index">index.txtで使うもの</a></h3>
+<p>テンプレートファイルのindex.txtでは以下の特殊タグが使えます。
+</p>
+<pre class="display">&lt;LOOP HTML_LIST&gt;
+    &lt;HTML_LINK&gt;
+    &lt;HTML_TITLE&gt;
+    &lt;HTML_SIZE&gt;
+&lt;/LOOP&gt;
+    HTMLファイルのリストを構成します。
+</pre>
+
+<pre class="display">&lt;HTML_LINK&gt;
+    HTMLファイルのURLになります。
+    実際はHTMLのファイル名です。
+
+&lt;HTML_TITLE&gt;
+    HTMLファイルのタイトルになります。
+    日時を元に作られます。
+
+&lt;HTML_SIZE&gt;
+    HTMLファイルの大きさになります。
+</pre>
+
+<h3 class="subsection"><a name="theme_session" id="theme_session">session.txtで使うもの</a></h3>
+<p>テンプレートファイルのsession.txtでは以下の特殊タグが使えます。
+</p><p>サイトのリストと記事のリストを二重ループで以下のように構成します。
+</p>
+<pre class="display">&lt;LOOP SITE_LIST&gt;
+    &lt;SITE_ID&gt;
+    &lt;SITE_TITLE&gt;
+    &lt;SITE_LINK&gt;
+    &lt;SITE_RSS&gt;
+    &lt;SITE_DESCRIPTION&gt;
+    &lt;LOOP ITEM_LIST&gt;
+        &lt;ITEM_ID&gt;
+        &lt;ITEM_LINK&gt;
+        &lt;ITEM_TITLE&gt;
+        &lt;ITEM_DATE&gt;
+        &lt;ITEM_DESCRIPTION&gt;
+        &lt;ITEM_ENCODED&gt;
+        &lt;ITEM_CONTENT&gt;
+    &lt;/LOOP&gt;
+&lt;/LOOP&gt;
+</pre>
+<p>個々のタグの意味は以下のようになります。
+</p>
+<pre class="display">&lt;SITE_ID&gt;
+    そのサイトのIDになります。
+    URLのMD5値。
+
+&lt;SITE_TITLE&gt;
+    そのサイトのタイトルになります。
+
+&lt;SITE_LINK&gt;
+    そのサイトのURLになります。
+
+&lt;SITE_ID&gt;
+    そのサイトのRSSのMD5値になります。
+
+&lt;SITE_RSS&gt;
+    そのサイトのRSSのURLになります。
+
+&lt;SITE_DESCRIPTION&gt;
+    そのサイトの概要になります。
+
+&lt;ITEM_LINK&gt;
+    記事のURLになります。
+
+&lt;ITEM_ID&gt;
+    その記事のURLのMD5値になります。
+
+&lt;ITEM_TITLE&gt;
+    記事のタイトルになります。
+
+&lt;ITEM_DATE&gt;
+    記事の日付になります。
+
+&lt;ITEM_DESCRIPTION&gt;
+    記事の概要になります。
+    HTMLとして表示できるように変換されています。
+
+&lt;ITEM_ENCODED&gt;
+    記事の内容になります。
+    HTMLとして表示できるように変換されています。
+
+&lt;ITEM_CONTENT&gt;
+    記事の概要または内容になります。
+    両方あるときには内容になります。
+    HTMLとして表示できるように変換されています。
+</pre>
+<p>エラーが起きたRSSのURL一覧は以下のようにして構成します。
+</p>
+<pre class="display">&lt;LOOP ERROR_RSS_LIST&gt;
+    &lt;ERROR_RSS&gt;
+    &lt;ERROR_TYPE&gt;
+    &lt;ERROR_MESSAGE&gt;
+&lt;/LOOP&gt;
+    エラーが起きたRSSの一覧になります。
+</pre>
+<pre class="display">&lt;ERROR_RSS&gt;
+    エラーが起きたRSSのURLになります。
+
+&lt;ERROR_TYPE&gt;
+    エラーの種類になります。
+
+&lt;ERROR_MESSAGE&gt;
+    エラーメッセージになります。
+
+&lt;ERROR_RSS_NUM&gt;
+    エラーが起きたRSSの個数になります。
+</pre>
+
+<h2 class="section"><a name="server_load" id="server_load">サーバへの負荷軽減のために</a></h2>
+<p>KissReaderはRSSサーバへの負荷軽減のために以下の処理を行っています。
+</p><p><em>1. 起動頻度</em>
+</p><p>KissReaderを一度起動すると、30分間は起動できないようにしてあります。
+ただし、動作テストなどの目的で頻度を上げる場合に備えて、-Dオプションで変更が可能です。
+</p><p><em>2. if-modified-sinceヘッダ</em>
+</p><p>HTTP GETリクエストを発行する際に、if-modified-sinceヘッダをつけています。
+これにより、if-modified-sinceヘッダを解釈するサーバは<code class="filename">304 Not Modified</code>を返すことができます。
+ただし、動作テストに備えて、-uオプションで強制的にif-modified-sinceヘッダをつけない処理が可能です。
+</p>
+<p>RSSツールとトラフィックの問題については、
+たとえば以下のサイトを参照してください。
+</p>
+<ul><li>
+<a href="http://www.kanzaki.com/memo/2004/12/09-1">RSSとトラフィックの問題 (神崎さん)</a>
+</li></ul>
+<h2 class="section"><a name="history" id="history">更新履歴</a></h2>
+<ul><li>
+2005年1月17日、Version 0.8.0リリース。
+<ul><li>
+defaultテーマにJavaScriptによるナビゲーション機能を追加。
+</li></ul><pre>n --- 次のサイト
+p --- 前のサイト
+. --- 現在のサイト
+&lt; --- 先頭
+&gt; --- 末尾
+</pre>
+<p>この修正についてはせきむらさんの
+<a href="http://qootas.org/archives/2005/01/rss_rolling.html">「RSS Rolling みたいの」</a>を参考にしました。感謝します。
+</p>
+
+</li>
+<li>
+2004年12月13日、Version 0.7.1リリース。
+<ul><li>
+-Cオプションが効かないバグを修正。
+</li>
+<li>
+モジュール化の修正漏れなおし。
+</li></ul>
+</li>
+<li>
+2004年12月13日、Version 0.7.0リリース。
+<ul><li>
+モジュール化(Yuki::RSSReader)。
+</li>
+<li>
+DRIVER_VERSIONを追加。
+</li></ul>
+</li>
+<li>
+2004年12月10日、Version 0.6.0リリース。
+<ul><li>
+-Dオプションが効いていなかったのを修正。
+</li>
+<li>
+出力するHTMLのデフォルトエンコーディングをUTF-8にした。
+</li>
+<li>
+エンコーディングを指定する-eオプションを追加。
+</li>
+<li>
+HTML_ENCODINGを追加。テンプレートもエンコーディング非依存にした。
+</li>
+<li>
+VERSION_NUMBERを追加。
+</li></ul>
+</li>
+<li>
+2004年12月9日、Version 0.5.0リリース。
+<ul><li>
+last-modifiedのチェック部分を修正。
+</li>
+<li>
+-Dオプション追加。
+</li></ul>
+</li>
+<li>
+2004年12月7日、Version 0.4.0リリース。
+<ul><li>
+ドキュメントを少し整理。
+</li>
+<li>
+DEBUG_OUTPUT追加。
+</li>
+<li>
+タグの途中に改行があるとうまくタグが除去できないバグ修正。
+</li></ul>
+</li>
+<li>
+2004年12月6日、Version 0.3.1リリース。
+<ul><li>
+lib/Class/XPath.pmを同梱。
+</li></ul>
+</li>
+<li>
+2004年12月6日、Version 0.3.0リリース。
+<ul><li>
+全体をリファクタリング。
+</li>
+<li>
+-Tオプション, -yオプション追加。
+</li></ul>
+</li>
+<li>
+2004年12月6日、Version 0.2.2リリース。
+<ul><li>
+項目が空のときに落ちるバグを修正。
+</li>
+<li>
+項目の更新情報が保存されないバグの修正。
+</li></ul>
+</li>
+<li>
+2004年12月5日、Version 0.2.1リリース。
+<ul><li>
+細かな修正。
+</li></ul>
+</li>
+<li>
+2004年12月5日、Version 0.2.0リリース。
+<ul><li>
+バッチファイルを同梱。
+</li>
+<li>
+ユーザーズマニュアルを同梱。
+</li></ul>
+</li>
+<li>
+2004年12月5日、Version 0.1.0リリース。
+</li>
+<li>
+2004年12月5日、Version 0.0.5リリース。
+</li>
+<li>
+2004年12月4日、Version 0.0.4リリース。
+</li>
+<li>
+2004年12月4日、Version 0.0.3リリース。
+</li>
+<li>
+2004年12月4日、Version 0.0.2リリース。
+</li>
+<li>
+2004年12月3日、Version 0.0.1リリース。
+</li>
+<li>
+2004年12月2日、Version 0.0.0リリース。
+</li>
+<li>
+2004年12月2日、準備開始。
+</li></ul>
+<h2 class="section"><a name="links" id="links">関連リンク</a></h2>
+<ul><li>
+<a href="http://www.hyuki.com/kissreader/#feed">KissReaderの感想・バグ報告・意見など</a>
+</li>
+<li>
+<a href="http://www.kanzaki.com/docs/sw/rss.html">RSS -- サイト情報の要約と公開 (神崎さん)</a>
+</li>
+<li>
+<a href="http://homepage3.nifty.com/hippo2000/perltips/xml/xmlenc.htm">Perl XMLでencoding='Shift_JIS'や'euc-jp'を使う (hippo2000さん)</a>
+</li>
+<li>
+<a href="http://www.timaoutloud.org/">tima thinking outloud (XML::RSS::Parserの作者)</a>
+</li>
+<li>
+<a href="http://search.cpan.org/~tima/">XML::RSS::Parserの作者, CPANのページ</a>
+</li></ul>
+</div> <!-- class_body -->
+
+<div class="footer">
+<hr />
+<p>
+(C) 2004 結城浩<br />
+<a href="http://www.hyuki.com/">http://www.hyuki.com/</a><br />
+<a href="http://www.hyuki.com/kissreader/manual.html">http://www.hyuki.com/kissreader/manual.html</a><br />
+<a href="http://www.hyuki.com/kissreader/#feed">KissReaderの感想・バグ報告・意見など</a><br />
+</p>
+</div>
+</body>
+</html>

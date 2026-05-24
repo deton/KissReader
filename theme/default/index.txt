@@ -1,0 +1,8 @@
+<INCLUDE header.txt>
+<h1><HTML_TITLE></h1>
+<ul>
+    <LOOP HTML_LIST>
+        <li><a href="<HTML_LINK>"><HTML_TITLE></a> (<HTML_SIZE>)</li>
+    </LOOP>
+</ul>
+<INCLUDE footer.txt>
