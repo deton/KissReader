@@ -1,6 +1,12 @@
 #
 # KissReader Sample url.txt
 #
-http://www.hyuki.com/diary/rss
-http://www.hyuki.com/tf/?rss
-# http://slashdot.jp/slashdot.rss
+#http://rss.itmedia.co.jp/rss/2.0/news_bursts.xml
+#https://ascii.jp/rss.xml
+#https://www.publickey1.jp/atom.xml
+https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf
+#https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf
+#https://av.watch.impress.co.jp/data/rss/1.0/avw/feed.rdf
+#https://k-tai.watch.impress.co.jp/data/rss/1.0/ktw/feed.rdf
+#https://cloud.watch.impress.co.jp/data/rss/1.0/clw/feed.rdf
+#https://akiba-pc.watch.impress.co.jp/data/rss/1.0/ah/feed.rdf

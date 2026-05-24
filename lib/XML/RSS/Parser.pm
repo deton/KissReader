@@ -21,6 +21,7 @@ my $rss_namespaces = {
 	'http://purl.org/rss/1.0'=>1,
 #	'http://purl.org/rss/2.0'}=>1,
 	'http://backend.userland.com/rss2'=>1
+#	'http://www.w3.org/2005/Atom'=>1
 };
 
 my $preserve = {
@@ -98,10 +99,10 @@ sub _hdlr_start {
 	# find RSS namespace and store if any. skip the root tag since it can vary
 	# and doesn't really serve much of a purpose other then to make walking the
 	# tree more complicated.
-	if ($el eq 'rss' || $el eq 'RDF' || $el eq 'channel') {
+	if ($el eq 'rss' || $el eq 'RDF' || $el eq 'channel' || $el eq 'feed') {
 		$xp->{__feed}->rss_namespace_uri( _find_rss_namespace_uri($xp) )
 			if (  $xp->new_ns_prefixes );
-		return unless ($el eq 'channel');
+		return unless ($el eq 'channel' || $el eq 'feed');
 	}
 		
 	# preserve specific blocks of embedded macrkup (aka XHTML).

@@ -334,15 +334,19 @@ sub parse_rss($$$) {
 
     # Channel's title, link, description.
     my ($title, $link, $description);
-    if ($feed->channel->children) {
+    if ($feed->channel && $feed->channel->children) {
         for my $e ($feed->channel->children) {
             # $self->print_debug("parse_rss: channel: name = ", encode('Shift_JIS', $e->name));
             # $self->print_debug("parse_rss: chennel: value = ", encode('Shift_JIS', $e->value));
             if ($e->name() =~ /\btitle$/) {
                 $title = $e->value();
-            } elsif ($e->name() =~ /\blink$/) {
+            } elsif ($e->name() =~ /\blink$/ && $e->value() =~ /.+/) {
                 $link = $e->value();
+            #} elsif ($e->name() =~ /\bid$/ && $e->value() =~ /.+/) {
+            #    $link = $e->value();
             } elsif ($e->name() =~ /\bdescription$/) {
+                $description = $e->value();
+            } elsif ($e->name() =~ /\bsummary$/) {
                 $description = $e->value();
             }
         }
@@ -372,10 +376,25 @@ sub parse_rss($$$) {
                 # $self->print_debug("parse_rss: item: value = ", encode('Shift_JIS', $e->value));
                 if ($e->name =~ /\b(title|link|description|encoded|date)$/) {
                     my ($name, $value) = ($1, $e->value);
+                    if ($e->name eq 'http://www.w3.org/2005/Atom/link') {
+                        my $attrs = $e->attributes();
+                        $value = $attrs->{'href'};
+                    }
+                    # ignore <xhtml:link href="URL" /> after <link>URL</link>
+                    elsif ($name eq 'link' && length($value) == 0) {
+                        next;
+                    }
                     if ($name eq 'link') {
                         $value = $self->scheme_filter($value);
                     }
                     $item{$1} = encode($self->{encoding}, $value);
+                #} elsif ($e->name() =~ /\bid$/ && $e->value() =~ /.+/) {
+                #    my $value = $self->scheme_filter($e->value);
+                #    $item{'link'} = encode($self->{encoding}, $value);
+                } elsif ($e->name() =~ /\b(summary|content)$/) {
+                    $item{'description'} = encode($self->{encoding}, $e->value);
+                } elsif ($e->name() =~ /\b(pubDate|published)$/) {
+                    $item{'date'} = encode($self->{encoding}, $e->value);
                 }
             }
             push(@item_list, \%item);
@@ -437,6 +456,11 @@ sub output_html($$) {
                 $content = $item->{ITEM_DESCRIPTION};
             }
             $item->{ITEM_CONTENT} = $content;
+
+            # ignore advertisement ITEM
+            #next if ($item->{ITEM_TITLE} =~ /^AD:/);
+            #next if ($item->{ITEM_TITLE} =~ /^PR:/);
+            #next if ($item->{ITEM_TITLE} =~ /^\[PR\] /);
 
             # Is ITEM updated?
             my $item_digest = md5_hex($i->{title} . $i->{date} . $i->{description} . $i->{encoded});
@@ -552,7 +576,7 @@ sub build_index_html($) {
         %template_option,
     );
     my @html_list;
-    for my $ref (reverse sort { $b->{filename} <=> $a->{filename} } @files) {
+    for my $ref (sort { $b->{filename} cmp $a->{filename} } @files) {
         if ($ref->{filename} =~ /^$self->{html_prefix}(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\.html$/) {
             my ($year, $mon, $day, $hour, $min, $sec) = ($1, $2, $3, $4, $5, $6);
             push(@html_list,
@@ -712,6 +736,7 @@ sub get_time_string($) {
 # Only http:, https: and ftp: schemes are allowed for <url> and <link>
 sub scheme_filter($$) {
     my ($self, $link) = @_;
+    $link =~ s/\n//g;
     if ($link =~ /^(http|https|ftp):/) {
         return $link;
     } else {

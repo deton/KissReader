@@ -30,9 +30,25 @@ sub attribute { undef }
 sub attributes { undef }
 
 # Feed specific methods. Mostly for convenience.
-sub channel { $_[0]->children($_[0]->{rss_namespace_uri}.'channel'); }
+sub channel {
+	if ($_[0]->children($_[0]->{rss_namespace_uri}.'channel')) {
+		$_[0]->children($_[0]->{rss_namespace_uri}.'channel');
+	} else {
+		$_[0]->children($_[0]->{rss_namespace_uri}.'/feed');
+	}
+}
 sub image { $_[0]->channel->children($_[0]->{rss_namespace_uri}.'image'); }
-sub items { $_[0]->channel->children($_[0]->{rss_namespace_uri}.'item'); }
+sub items {
+	if ($_[0]->channel) {
+		if ($_[0]->channel->children($_[0]->{rss_namespace_uri}.'item')) {
+			$_[0]->channel->children($_[0]->{rss_namespace_uri}.'item')
+		} else {
+			$_[0]->channel->children($_[0]->{rss_namespace_uri}.'/entry');
+		}
+	} else {
+		undef
+	}
+}
 sub item_count { my @i = $_[0]->items; $#i+1; }
 sub rss_namespace_uri { 
 	$_[0]->{rss_namespace_uri} = $_[1] if $_[1]; 

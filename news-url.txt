@@ -1,4 +1,2 @@
-http://slashdot.jp/slashdot.rss
-http://bulknews.net/rss/rdf.cgi?NikkeiIT
-http://japan.cnet.com/rss/index.rdf
-http://www3.asahi.com/rss/index.rdf
+https://feeds.japan.cnet.com/rss/cnet/all.rdf
+https://rss.asahi.com/rss/asahi/newsheadlines.rdf

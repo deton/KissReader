@@ -7,7 +7,7 @@
 use strict;
 
 my $DRIVER_NAME = "KissReader";
-my $DRIVER_VERSION = "0.7.1";
+my $DRIVER_VERSION = "0.7.1+kh1";
 
 # Modules.
 use lib "./lib";
