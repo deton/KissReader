@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="Shift_JIS"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ja" lang="ja">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta http-equiv="content-style-type" content="text/css" />
     <link rev="made" href="mailto:hyuki@hyuki.com" />
     <link rel="index" href="manual.html" />
@@ -156,129 +156,129 @@ strong {
     font-weight: bold;
 }
     </style>
-    <title>KissReader���[�U�[�Y�}�j���A��</title>
+    <title>KissReaderユーザーズマニュアル</title>
 </head>
 <body>
 <div class="titles">
-    <h1 class="title">KissReader���[�U�[�Y�}�j���A��</h1>
-    <p class="author">����_</p>
+    <h1 class="title">KissReaderユーザーズマニュアル</h1>
+    <p class="author">結城浩</p>
 </div>
 <p class="summary">
-KissReader�̃��[�U�[�Y�}�j���A���ł��B
-���̃}�j���A���́A�z�z�t�@�C���ɂ���������Ă��܂��B
+KissReaderのユーザーズマニュアルです。
+このマニュアルは、配布ファイルにも同梱されています。
 </p>
 
 <div class="body"> <!-- class_body -->
 
-<h2 class="section"><a name="mokuji" id="mokuji">�ڎ�</a></h2>
+<h2 class="section"><a name="mokuji" id="mokuji">目次</a></h2>
 <ul><li>
-<a href="#intro">�͂��߂�</a>
+<a href="#intro">はじめに</a>
 </li>
 <li>
-<a href="#requirement">�K�v�Ȃ���</a>
+<a href="#requirement">必要なもの</a>
 </li>
 <li>
-<a href="#rss_version">�Ή����Ă���RSS�̃o�[�W����</a>
+<a href="#rss_version">対応しているRSSのバージョン</a>
 </li>
 <li>
-<a href="#install">�C���X�g�[���Ɠ���e�X�g</a>
+<a href="#install">インストールと動作テスト</a>
 </li>
 <li>
-<a href="#files">�t�@�C���ꗗ</a>
+<a href="#files">ファイル一覧</a>
 </li>
 <li>
-<a href="#usage">�g����</a>
+<a href="#usage">使い方</a>
 <ul><li>
-<a href="#usage_basic">�uRSS�ꗗ�t�@�C���v�̏�����</a>
+<a href="#usage_basic">「RSS一覧ファイル」の書き方</a>
 </li>
 <li>
-<a href="#usage_command">�R�}���h���C��</a>
+<a href="#usage_command">コマンドライン</a>
 </li>
 <li>
-<a href="#usage_options">�R�}���h���C���I�v�V����</a>
+<a href="#usage_options">コマンドラインオプション</a>
 </li>
 <li>
-<a href="#usage_batch1">�o�b�`�t�@�C��(1)</a>
+<a href="#usage_batch1">バッチファイル(1)</a>
 </li>
 <li>
-<a href="#usage_batch2">�o�b�`�t�@�C��(2)</a>
+<a href="#usage_batch2">バッチファイル(2)</a>
 </li></ul></li>
 <li>
-<a href="#error">�G���[�̑Ώ��@</a>
+<a href="#error">エラーの対処法</a>
 <ul><li>
-<a href="#error_duration">You execute KissReader too often.�ƕ\�������</a>
+<a href="#error_duration">You execute KissReader too often.と表示される</a>
 </li>
 <li>
-<a href="#error_locate">Can't locate XML/RSS/Parser.pm�Ƃ����G���[���o��</a>
+<a href="#error_locate">Can't locate XML/RSS/Parser.pmというエラーが出る</a>
 </li>
 <li>
-<a href="#error_file">�G���[���N�������A�������悭�킩��Ȃ�</a>
+<a href="#error_file">エラーが起きたが、原因がよくわからない</a>
 </li>
 <li>
-<a href="#error_encmap">shift_jis.enc���I�[�v���ł��Ȃ�</a>
+<a href="#error_encmap">shift_jis.encがオープンできない</a>
 </li>
 <li>
-<a href="#error_encoding">�o�͂���HTML�̃G���R�[�f�B���O��ς�����</a>
+<a href="#error_encoding">出力するHTMLのエンコーディングを変えたい</a>
 </li></ul></li>
 <li>
-<a href="#theme">�e�[�}�쐬</a>
+<a href="#theme">テーマ作成</a>
 <ul><li>
-<a href="#theme_common">����</a>
+<a href="#theme_common">共通</a>
 </li>
 <li>
-<a href="#theme_index">index.txt�Ŏg������</a>
+<a href="#theme_index">index.txtで使うもの</a>
 </li>
 <li>
-<a href="#theme_session">session.txt�Ŏg������</a>
+<a href="#theme_session">session.txtで使うもの</a>
 </li></ul></li>
 <li>
-<a href="#server_load">�T�[�o�ւ̕��׌y���̂��߂�</a>
+<a href="#server_load">サーバへの負荷軽減のために</a>
 </li>
 <li>
-<a href="#history">�X�V����</a>
+<a href="#history">更新履歴</a>
 </li>
 <li>
-<a href="#links">�֘A�����N</a>
+<a href="#links">関連リンク</a>
 </li></ul>
-<h2 class="section"><a name="intro" id="intro">�͂��߂�</a></h2>
-<p><em>KissReader</em>�i�L�X�E���[�_�[�j�́A
-Perl�ŏ����ꂽ�V���v����RSS���[�_�[�ł��B
-</p><p>�g�����͒P���B
+<h2 class="section"><a name="intro" id="intro">はじめに</a></h2>
+<p><em>KissReader</em>（キス・リーダー）は、
+Perlで書かれたシンプルなRSSリーダーです。
+</p><p>使い方は単純。
 </p>
 <ul><li>
-���񂵂����T�C�g�́uRSS�ꗗ�v�������ꂽ�t�@�C����p�ӂ��Ă����B
+巡回したいサイトの「RSS一覧」が書かれたファイルを用意しておく。
 </li>
 <li>
-KissReader�𓮂����B
+KissReaderを動かす。
 </li>
 <li>
-�X�V���ꂽ�T�C�g�̓��e��HTML�ɂȂ�̂ŁA������u���E�U�œǂށB
-</li></ul><p>�e�T�C�g��RSS�̒��ɖ{�����܂߂Ĕz�M���Ă���ꍇ�ɂ́A�����HTML�ɂȂ�܂��B
-�ł�����AKissReader�𓮂����āA���[�J���ɕۑ����ꂽHTML���A
-�I�t���C���ł������ǂނ��Ƃ��ł��܂��B
-</p><p>KissReader���o�͂���HTML�́A���[�U�����R�ɃJ�X�^�}�C�Y�ł��܂��B
-</p><p>Web�x�[�X��RSS���[�_�[���x���Ɗ�����l�A
-RSS��URL�����������o�^�E�R�����g�A�E�g�������Ƃ����l�A
-���i�R�}���h���C���x�[�X�ō�Ƃ��Ă���l�ɂ͕֗��ł��B
-GUI�łȂ���₾�Ƃ����l�ɂ͕s�����ł��B
-</p><p>KissReader�̓t���[�\�t�g�E�F�A�ł��B
-���C�Z���X��Perl�Ɠ����ł��B
+更新されたサイトの内容がHTMLになるので、それをブラウザで読む。
+</li></ul><p>各サイトがRSSの中に本文を含めて配信している場合には、それもHTMLになります。
+ですから、KissReaderを動かして、ローカルに保存されたHTMLを、
+オフラインでゆっくり読むこともできます。
+</p><p>KissReaderが出力するHTMLは、ユーザが自由にカスタマイズできます。
+</p><p>WebベースのRSSリーダーが遅いと感じる人、
+RSSのURLをさくさく登録・コメントアウトしたいという人、
+普段コマンドラインベースで作業している人には便利です。
+GUIでなきゃやだという人には不向きです。
+</p><p>KissReaderはフリーソフトウェアです。
+ライセンスはPerlと同じです。
 </p>
 
-<h2 class="section"><a name="requirement" id="requirement">�K�v�Ȃ���</a></h2>
+<h2 class="section"><a name="requirement" id="requirement">必要なもの</a></h2>
 
-<p>�����Windows�̏ꍇ���������Ă��܂���B
+<p>結城はWindowsの場合しか試していません。
 </p>
 <ul><li>
-Windows�̏ꍇ
+Windowsの場合
 <ul><li>
 ActivePerl 5.8.4
-(ActivePerl 5.8.4�ɂ͕W����LWP::UserAgent��XML::Parser���܂܂�Ă��܂�)
+(ActivePerl 5.8.4には標準でLWP::UserAgentとXML::Parserが含まれています)
 </li></ul></li>
 <li>
-����ȊO�̏ꍇ
+それ以外の場合
 <ul><li>
-Perl 5.8.4�ȍ~
+Perl 5.8.4以降
 </li>
 <li>
 LWP::UserAgent
@@ -286,23 +286,23 @@ LWP::UserAgent
 <li>
 XML::Parser
 </li></ul></li></ul>
-<h2 class="section"><a name="rss_version" id="rss_version">�Ή����Ă���RSS�̃o�[�W����</a></h2>
-<p>KissReader���g���Ă���XML::RSS::Parser���W���[��(Timothy Appnel����ɂ��)�́A
-�����RSS�̃o�[�W�����ɂ�炸�A
-well-formed��RSS�Ɏ��Ă���΁A����΂��ď������悤�Ǝ��݂܂��B
-KissReader������ɏ�������������܂��B
-RSS 0.91, 1.0, 2.0�ł͓��삵�Ă���悤�ł��B
-ATOM�ł͓���͊m�F�ł��Ă��܂���B
+<h2 class="section"><a name="rss_version" id="rss_version">対応しているRSSのバージョン</a></h2>
+<p>KissReaderが使っているXML::RSS::Parserモジュール(Timothy Appnelさんによる)は、
+特定のRSSのバージョンによらず、
+well-formedでRSSに似ていれば、がんばって処理しようと試みます。
+KissReaderもそれに準じた動作をします。
+RSS 0.91, 1.0, 2.0では動作しているようです。
+ATOMでは動作は確認できていません。
 </p>
 <ul><li>
-<a href="#links">�֘A�����N</a>
+<a href="#links">関連リンク</a>
 </li></ul>
-<h2 class="section"><a name="install" id="install">�C���X�g�[���Ɠ���e�X�g</a></h2>
-<p>0. <a href="#requirement">�K�v�Ȃ���</a>��p�ӂ��܂��B
-</p><p>1. �_�E�����[�h����zip�t�@�C����W�J���܂��B
-</p><p>2. �W�J�����<code class="filename"> kissXXX </code>�Ƃ����f�B���N�g��������܂��BXXX�̓o�[�W�����ԍ��ł��B
-</p><p>3. <code class="filename"> kissXXX </code>�̃f�B���N�g���Ɉړ����܂��B������<code class="filename">kissreader.pl</code>��<code class="filename">url.txt</code>������܂��B
-</p><p>4. �R�}���h���C������ <em> <code class="filename"> perl kissreader.pl url.txt </code> </em> �����s���܂��B
+<h2 class="section"><a name="install" id="install">インストールと動作テスト</a></h2>
+<p>0. <a href="#requirement">必要なもの</a>を用意します。
+</p><p>1. ダウンロードしたzipファイルを展開します。
+</p><p>2. 展開すると<code class="filename"> kissXXX </code>というディレクトリが作られます。XXXはバージョン番号です。
+</p><p>3. <code class="filename"> kissXXX </code>のディレクトリに移動します。そこに<code class="filename">kissreader.pl</code>と<code class="filename">url.txt</code>があります。
+</p><p>4. コマンドラインから <em> <code class="filename"> perl kissreader.pl url.txt </code> </em> を実行します。
 </p>
 <blockquote class="display"><pre>&gt; <em>perl kissreader.pl url.txt</em>
 Reading (1/2) http://www.hyuki.com/diary/rss
@@ -310,39 +310,39 @@ Reading (2/2) http://www.hyuki.com/tf/?rss
 2 channels are updated.
 ./html/index.html is created.
 </pre></blockquote>
-<p>5. �u���E�U�� <code class="filename"> ./html/index.html </code> �����܂��B
+<p>5. ブラウザで <code class="filename"> ./html/index.html </code> を見ます。
 </p>
 
-<p><em>����</em>
-</p><p>���삳����ƁA�ȉ��̂悤�ȃ��b�Z�[�W���o��ꍇ������܂��B
+<p><em>注意</em>
+</p><p>動作させると、以下のようなメッセージが出る場合があります。
 </p>
 <pre class="display">Parse error: Couldn't open encmap shift_jis.enc:No such file or directory.
 </pre>
-<p>�����<code class="filename"> /Perl/site/lib/XML/Parser/Encodings/shift_jis.enc </code>
-�Ƃ����t�@�C�������݂��Ȃ����߂ɔ������܂��B
-���̑Ώ����@�ɂ��ẮA
-<a href="#error_encmap">�ushift_jis.enc���I�[�v���ł��Ȃ��Ƃ��v</a>���Q�l�ɂ��Ă��������B
+<p>これは<code class="filename"> /Perl/site/lib/XML/Parser/Encodings/shift_jis.enc </code>
+というファイルが存在しないために発生します。
+この対処方法については、
+<a href="#error_encmap">「shift_jis.encがオープンできないとき」</a>を参考にしてください。
 </p>
 
-<h2 class="section"><a name="files" id="files">�t�@�C���ꗗ</a></h2>
+<h2 class="section"><a name="files" id="files">ファイル一覧</a></h2>
 
 <pre class="display">manual.html
-    KissReader���[�U�[�Y�}�j���A��
+    KissReaderユーザーズマニュアル
 
 kissreader.pl
-    KissReader�{��
+    KissReader本体
 
 url.txt
-    �T���v���́uRSS�ꗗ�v�irun.bat�Ŏg�p�j
+    サンプルの「RSS一覧」（run.batで使用）
 
 news-url.txt
-    �T���v���́uRSS�ꗗ�v�inews.bat�Ŏg�p�j
+    サンプルの「RSS一覧」（news.batで使用）
 
 run.bat
-    �T���v���o�b�`�t�@�C��
+    サンプルバッチファイル
 
 news.bat
-    �T���v���o�b�`�t�@�C��
+    サンプルバッチファイル
 
 lib/HTML/Template.pm
 lib/XML/RSS/Parser.pm
@@ -350,32 +350,32 @@ lib/XML/RSS/Parser/Element.pm
 lib/XML/RSS/Parser/Feed.pm
 lib/Class/XPath.pm
 lib/Yuki/RSSReader.pm
-    �g�p���郂�W���[��
+    使用するモジュール
 
 css/default.css
 css/tight.css
-    �e�e�[�}�Ŏg�p����X�^�C���V�[�g
+    各テーマで使用するスタイルシート
 
 theme/default/footer.txt
 theme/default/header.txt
 theme/default/index.txt
 theme/default/session.txt
-    default�e�[�}�p�̃e���v���[�g�t�@�C��
+    defaultテーマ用のテンプレートファイル
 
 theme/tight/footer.txt
 theme/tight/header.txt
 theme/tight/index.txt
 theme/tight/session.txt
-    tight�e�[�}�p�̃e���v���[�g�t�@�C��
+    tightテーマ用のテンプレートファイル
 </pre>
 
-<h2 class="section"><a name="usage" id="usage">�g����</a></h2>
+<h2 class="section"><a name="usage" id="usage">使い方</a></h2>
 
-<h3 class="subsection"><a name="usage_basic" id="usage_basic">�uRSS�ꗗ�t�@�C���v�̏�����</a></h3>
-<p>KissReader�̃R�}���h���C���Ŏw�肷��t�@�C�����uRSS�ꗗ�t�@�C���v�ɂȂ�܂�(���Ƃ���url.txt)�B
-</p><p>���񂵂����T�C�g����������A����RSS��URL��url.txt�ɏ����܂��B
-1�s�ɂ�1��URL�������܂��B�s����#�������ƃR�����g�ɂȂ�܂��B
-���Ƃ��Ύ��̂悤�ɏ����܂��B
+<h3 class="subsection"><a name="usage_basic" id="usage_basic">「RSS一覧ファイル」の書き方</a></h3>
+<p>KissReaderのコマンドラインで指定するファイルが「RSS一覧ファイル」になります(たとえばurl.txt)。
+</p><p>巡回したいサイトがあったら、そのRSSのURLをurl.txtに書きます。
+1行には1個のURLを書きます。行頭に#をおくとコメントになります。
+たとえば次のように書きます。
 </p>
 <pre class="display">#
 # KissReader Sample url.txt
@@ -384,88 +384,88 @@ https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf
 # https://ascii.jp/rss.xml
 </pre>
 
-<h3 class="subsection"><a name="usage_command" id="usage_command">�R�}���h���C��</a></h3>
-<p>KissReader�̃R�}���h���C���͎��̂悤�Ȍ`���ł��B
+<h3 class="subsection"><a name="usage_command" id="usage_command">コマンドライン</a></h3>
+<p>KissReaderのコマンドラインは次のような形式です。
 </p>
-<pre class="display">perl kissreader.pl [�I�v�V����] url.txt
+<pre class="display">perl kissreader.pl [オプション] url.txt
 </pre>
-<p>�I�v�V�����̌�ɏ������t�@�C�������uRSS�ꗗ�t�@�C���v�ɂȂ�܂��B
-���̃t�@�C����؂�ւ���΁A�ʂ̏��񃊃X�g����邱�Ƃ��ł��܂��B
+<p>オプションの後に書いたファイル名が「RSS一覧ファイル」になります。
+このファイルを切り替えれば、別の巡回リストを作ることができます。
 </p>
 
-<h3 class="subsection"><a name="usage_options" id="usage_options">�R�}���h���C���I�v�V����</a></h3>
+<h3 class="subsection"><a name="usage_options" id="usage_options">コマンドラインオプション</a></h3>
 
 <pre class="display">--version
-    �o�[�W�����ԍ���\�����܂��B
+    バージョン番号を表示します。
 
 -d
-    �f�o�b�O����\�����܂��B
-    �f�t�H���g�̓I�t�ł��B
-    �����ŕ\�������f�o�b�O���́A
-    �e���v���[�g��&lt;DEBUG_OUTPUT&gt;��HTML�ɏo�͂��邱�Ƃ��ł��܂��B
+    デバッグ情報を表示します。
+    デフォルトはオフです。
+    ここで表示されるデバッグ情報は、
+    テンプレートの&lt;DEBUG_OUTPUT&gt;でHTMLに出力することもできます。
 
 -s status-file-name
-    �X�e�[�^�X�t�@�C���̖��O���w�肵�܂��B
-    �f�t�H���g�� &quot;_status&quot; �ł��B
+    ステータスファイルの名前を指定します。
+    デフォルトは &quot;_status&quot; です。
 
 -t theme-dir-name
-    �e�[�}�f�B���N�g���̖��O���w�肵�܂��B
-    �f�t�H���g�� &quot;./theme/default&quot; �ł��B
+    テーマディレクトリの名前を指定します。
+    デフォルトは &quot;./theme/default&quot; です。
 
 -u
-    ���ׂẴT�C�g���X�V���܂��B
-    �f�t�H���g�̓I�t�ł��B
+    すべてのサイトを更新します。
+    デフォルトはオフです。
 
 -a user-agent-name
-    ���[�U�G�[�W�F���g�����w�肵�܂��B
-    �f�t�H���g�� &quot;KissReader/�o�[�W�����ԍ�&quot; �ł��B
+    ユーザエージェント名を指定します。
+    デフォルトは &quot;KissReader/バージョン番号&quot; です。
 
 -o output-dir-name
-    HTML�t�@�C���̏o�̓f�B���N�g�����w�肵�܂��B
-    �f�t�H���g�� &quot;./html&quot; �ł��B
+    HTMLファイルの出力ディレクトリを指定します。
+    デフォルトは &quot;./html&quot; です。
 
 -F
-    ��M����RSS��XML�t�@�C���Ƃ��ĕۑ����܂��B
-    �f�t�H���g�̓I�t�ł��B
+    受信したRSSをXMLファイルとして保存します。
+    デフォルトはオフです。
 
 -C
-    �X�e�[�^�X�t�@�C�����N���A���܂��B
-    �f�t�H���g�̓I�t�ł��B
+    ステータスファイルをクリアします。
+    デフォルトはオフです。
 
 -x expire-days
-    �w�肵�������ȑO�̃X�e�[�^�X�t�@�C���̏����N���A���܂��B
-    �o�̓f�B���N�g���ɍ��ꂽHTML�t�@�C���̓N���A���܂���B
-    �f�t�H���g��&quot;0&quot;(�N���A���Ȃ�)�ł��B
+    指定した日数以前のステータスファイルの情報をクリアします。
+    出力ディレクトリに作られたHTMLファイルはクリアしません。
+    デフォルトは&quot;0&quot;(クリアしない)です。
 
 -y proxy
-    HTTP�v���L�V���w�肵�܂��B
-    �f�t�H���g��&quot;&quot;(�v���L�V�Ȃ�)�ł��B
+    HTTPプロキシを指定します。
+    デフォルトは&quot;&quot;(プロキシなし)です。
 
 -T seconds
-    �^�C���A�E�g�̕b�����w�肵�܂��B
-    �f�t�H���g��180�b�ł��B
+    タイムアウトの秒数を指定します。
+    デフォルトは180秒です。
 
 -D minutes
-    RSS�T�[�o�ւ̃A�N�Z�X�Ԋu���w�肵�܂��B
-    �f�t�H���g��30���ł��B
-    �����ɃA�N�Z�X�������Ƃ��ɂ� -D 0 ���w�肵�܂��B
+    RSSサーバへのアクセス間隔を指定します。
+    デフォルトは30分です。
+    すぐにアクセスしたいときには -D 0 を指定します。
 
 -e encoding
-    �o��HTML�̃G���R�[�f�B���O���w�肵�܂��B
-    �f�t�H���g��&quot;UTF-8&quot;�ł��B
-    ���̒l�́A�e���v���[�g��&lt;HTML_ENCODING&gt;��HTML�ɏo�͂��邱�Ƃ��ł��܂��B
+    出力HTMLのエンコーディングを指定します。
+    デフォルトは&quot;UTF-8&quot;です。
+    この値は、テンプレートの&lt;HTML_ENCODING&gt;でHTMLに出力することができます。
 </pre>
 
-<p>�I�v�V�����̈ꗗ�́A<code class="filename"> perldoc kissreader.pl </code> �Ō��邱�Ƃ��ł��܂��B
+<p>オプションの一覧は、<code class="filename"> perldoc kissreader.pl </code> で見ることもできます。
 </p>
 
-<h3 class="subsection"><a name="usage_batch1" id="usage_batch1">�o�b�`�t�@�C��(1)</a></h3>
+<h3 class="subsection"><a name="usage_batch1" id="usage_batch1">バッチファイル(1)</a></h3>
 
-<p>Windows�ł́A
-�������Ă��� <em>run.bat</em> �𓮍삳����ƁA
-<code class="filename"> url.txt </code>�ɏ�����Ă���RSS�����񂵂܂��B
-</p><p>HTML���쐬����f�B���N�g����<code class="filename"> ./html </code>�ŁA
-�e�[�}��<code class="filename"> ./theme/default </code>�ł��B
+<p>Windowsでは、
+同梱している <em>run.bat</em> を動作させると、
+<code class="filename"> url.txt </code>に書かれているRSSを巡回します。
+</p><p>HTMLを作成するディレクトリは<code class="filename"> ./html </code>で、
+テーマは<code class="filename"> ./theme/default </code>です。
 </p>
 <pre class="display">&gt; <em>run</em>
 Reading (1/2) http://www.hyuki.com/diary/rss
@@ -474,12 +474,12 @@ Updated sites: 2.
 ./html/index.html is created.
 </pre>
 
-<h3 class="subsection"><a name="usage_batch2" id="usage_batch2">�o�b�`�t�@�C��(2)</a></h3>
-<p>Windows�ł́A
-�������Ă��� <em>news.bat</em> �𓮍삳����ƁA
-<code class="filename"> news-url.txt </code>�ɏ�����Ă���RSS�����񂵂܂��B
-</p><p>HTML���쐬����f�B���N�g����<code class="filename"> ./news </code>�ŁA
-�e�[�}��<code class="filename"> ./theme/tight </code>�ł��B
+<h3 class="subsection"><a name="usage_batch2" id="usage_batch2">バッチファイル(2)</a></h3>
+<p>Windowsでは、
+同梱している <em>news.bat</em> を動作させると、
+<code class="filename"> news-url.txt </code>に書かれているRSSを巡回します。
+</p><p>HTMLを作成するディレクトリは<code class="filename"> ./news </code>で、
+テーマは<code class="filename"> ./theme/tight </code>です。
 </p>
 <pre class="display">&gt; <em>news</em>
 Reading (1/4) http://slashdot.jp/slashdot.rss
@@ -490,52 +490,52 @@ Updated sites: 4.
 ./news/index.html is created.
 </pre>
 
-<h2 class="section"><a name="error" id="error">�G���[�̑Ώ��@</a></h2>
-<h3 class="subsection"><a name="error_duration" id="error_duration">You execute KissReader too often.�ƕ\�������</a></h3>
-<p>�p�ɂ�KissReader���N������ƁA
-�ȉ��̂悤�ȃ��b�Z�[�W���o�Ă����ɏI�����܂��B
-�����RSS�T�[�o�ɕ��ׂ������Ȃ��悤�ɂ��邽�߂ł��B
-</p><p>�}���Ƃ��ɂ�-D�I�v�V�������g���ĊԊu�𒲐����Ă��������B
-�����ɃA�N�Z�X����ɂ�-D0���g���܂��B
+<h2 class="section"><a name="error" id="error">エラーの対処法</a></h2>
+<h3 class="subsection"><a name="error_duration" id="error_duration">You execute KissReader too often.と表示される</a></h3>
+<p>頻繁にKissReaderを起動すると、
+以下のようなメッセージが出てすぐに終了します。
+これはRSSサーバに負荷をかけないようにするためです。
+</p><p>急ぐときには-Dオプションを使って間隔を調整してください。
+すぐにアクセスするには-D0を使います。
 </p>
 
 <pre class="display">You execute KissReader too often. Please wait XX minutes more.
 Try -D0 option if you couldn't wait.
 </pre>
 
-<h3 class="subsection"><a name="error_locate" id="error_locate">Can't locate XML/RSS/Parser.pm�Ƃ����G���[���o��</a></h3>
-<p>�ȉ��̂悤�ȃG���[�ɂȂ�̂́A
-�����炭kissreader.pl������f�B���N�g���ȊO���瓮�������Ƃ��Ă���Ƃ����Ǝv���܂��B
+<h3 class="subsection"><a name="error_locate" id="error_locate">Can't locate XML/RSS/Parser.pmというエラーが出る</a></h3>
+<p>以下のようなエラーになるのは、
+おそらくkissreader.plがあるディレクトリ以外から動かそうとしているときだと思います。
 </p>
 <pre class="display">Can't locate XML/RSS/Parser.pm
 Can't locate XML/RSS/Parser.pm in @INC (@INC contains: ./lib C:/Perl/lib C:/Perl/site/lib .) at ...
 BEGIN failed--compilation aborted at ...
 </pre>
-<p>����ɑΏ����邽�߂ɂ́Akissreader.pl�̂͂��߂̕��ɂ���ȉ��̍s�����������܂��B
+<p>これに対処するためには、kissreader.plのはじめの方にある以下の行を書き換えます。
 </p>
 <pre class="display">use lib &quot;./lib&quot;;
 </pre>
-<p>���̕������AKissReader��W�J�����Ƃ��ɂł���lib�f�B���N�g�����w���悤�ɁA
-���Ȃ��̊��ɍ��킹�Ďw�肵�Ă��������B
-���Ƃ��΁A���̂悤�ɂ��܂��B
+<p>この部分を、KissReaderを展開したときにできるlibディレクトリを指すように、
+あなたの環境に合わせて指定してください。
+たとえば、次のようにします。
 </p>
 <pre class="display">use lib &quot;C:/work/kissreader/kissXXX/lib&quot;;
 </pre>
-<p>���邢�́AKissReader��W�J�����Ƃ��ɂł��� lib �f�B���N�g���ȉ��̓��e���A
-Perl�̃C���X�g�[���f�B���N�g���ȉ��ɂ��� <code class="filename">site\lib</code> �ȉ� (���Ƃ��� <code class="filename">C:\Perl\site\lib</code> )�ɃR�s�[���Ă��悢�ł��B
+<p>あるいは、KissReaderを展開したときにできる lib ディレクトリ以下の内容を、
+Perlのインストールディレクトリ以下にある <code class="filename">site\lib</code> 以下 (たとえば <code class="filename">C:\Perl\site\lib</code> )にコピーしてもよいです。
 </p>
 
-<h3 class="subsection"><a name="error_file" id="error_file">�G���[���N�������A�������悭�킩��Ȃ�</a></h3>
-<p>�����G���[���N���Ă���̂����A�������悭������Ȃ��Ƃ��ɂ́A
-<code class="filename"> -d -F </code>�Ƃ����I�v�V���������܂��B
-����ƁA�f�o�b�O��񂪏o��ƂƂ��ɁA�擾����RSS���t�@�C���Ƃ��ĕۑ����܂��B
-</p><p>���x���J��Ԃ��Ď��s���邽�߂ɂ́A�����I�ɍX�V���s��<code class="filename"> -u </code>�I�v�V�������ǉ����āA
-<code class="filename"> -d -F -u </code>���w�肷��Ƃ悢�ł��傤�B
-���̂Ƃ��ɂ́uRSS�ꗗ�t�@�C���v�̒��ɂ͂��܂肽�������URL�����Ȃ��ق����悢�ł��傤�B
-</p><p>�ȉ��̗�ł́A
+<h3 class="subsection"><a name="error_file" id="error_file">エラーが起きたが、原因がよくわからない</a></h3>
+<p>何かエラーが起きているのだが、原因がよく分からないときには、
+<code class="filename"> -d -F </code>というオプションをつけます。
+すると、デバッグ情報が出るとともに、取得したRSSをファイルとして保存します。
+</p><p>何度も繰り返して実行するためには、強制的に更新を行う<code class="filename"> -u </code>オプションも追加して、
+<code class="filename"> -d -F -u </code>を指定するとよいでしょう。
+このときには「RSS一覧ファイル」の中にはあまりたくさんのURLを入れないほうがよいでしょう。
+</p><p>以下の例では、
 kiss-776f502a39d7cd2f25fb23cb3631673c.xml,
 kiss-10fbf8af72973c82eafdf0a09fe2f15c.xml
-�Ƃ����t�@�C��������Ă��܂��B
+というファイルが作られています。
 </p>
 <pre class="display">&gt; <em>perl kissreader.pl -d -F -u url.txt</em>
 DEBUG: debug mode.
@@ -563,130 +563,130 @@ DEBUG: output_html: http://www.hyuki.com/diary/200412#i20041212201826 is updated
 DEBUG: output_html: http://www.hyuki.com/diary/200412#i20041208183941 is updated.
 ...
 </pre>
-<p>�Ȃ��A�����ŕ\�������f�o�b�O���̂����A
-HTML�t�@�C�����o�͂��钼�O�܂ł̂��̂́A
-�e���v���[�g�̓���^�O&lt;DEBUG_OUTPUT&gt;���g���āA
-HTML�ɏo�͂��邱�Ƃ��ł��܂��B
+<p>なお、ここで表示されるデバッグ情報のうち、
+HTMLファイルを出力する直前までのものは、
+テンプレートの特殊タグ&lt;DEBUG_OUTPUT&gt;を使って、
+HTMLに出力することもできます。
 </p>
 
-<h3 class="subsection"><a name="error_encmap" id="error_encmap">shift_jis.enc���I�[�v���ł��Ȃ�</a></h3>
-<p>�ȉ��̂悤�ȃG���[���łĎ��s�ł��Ȃ��Ƃ��́A
-<a href="http://homepage3.nifty.com/hippo2000/perltips/xml/xmlenc.htm">�uPerl XML��encoding='Shift_JIS'��'euc-jp'���g���v</a>�Ƃ����y�[�W���Q�l�ɂ��Ă��������B
+<h3 class="subsection"><a name="error_encmap" id="error_encmap">shift_jis.encがオープンできない</a></h3>
+<p>以下のようなエラーがでて実行できないときは、
+<a href="http://homepage3.nifty.com/hippo2000/perltips/xml/xmlenc.htm">「Perl XMLでencoding='Shift_JIS'や'euc-jp'を使う」</a>というページを参考にしてください。
 </p>
 <blockquote class="display"><pre>Couldn't open encmap shift_jis.enc:
 No such file or directory
  at C:/Perl/site/lib/XML/Parser.pm line 187
 </pre></blockquote>
 
-<h3 class="subsection"><a name="error_encoding" id="error_encoding">�o�͂���HTML�̃G���R�[�f�B���O��ς�����</a></h3>
-<p>�o�͂���HTML�̃G���R�[�f�B���O��ς������Ƃ��ɂ́A-e�I�v�V�������g���܂��B
+<h3 class="subsection"><a name="error_encoding" id="error_encoding">出力するHTMLのエンコーディングを変えたい</a></h3>
+<p>出力するHTMLのエンコーディングを変えたいときには、-eオプションを使います。
 </p>
-<blockquote class="display"><pre>perl kissreader.pl -e Shift_JIS url.txt         Shift_JIS�ɂ���ꍇ
+<blockquote class="display"><pre>perl kissreader.pl -e Shift_JIS url.txt         Shift_JISにする場合
 </pre></blockquote>
-<blockquote class="display"><pre>perl kissreader.pl -e EUC-jp url.txt            EUC-jp�ɂ���ꍇ
+<blockquote class="display"><pre>perl kissreader.pl -e EUC-jp url.txt            EUC-jpにする場合
 </pre></blockquote>
-<p>�Ȃ��A�����Ŏw�肵���G���R�[�f�B���O���́A
-�e���v���[�g�̓���^�O&lt;HTML_ENCODING&gt;���g���āA
-HTML�ɏo�͂��邱�Ƃ��ł��܂��B
-�������Ă���e���v���[�g��header.txt�t�@�C�����Q�Ƃ��Ă��������B
+<p>なお、ここで指定したエンコーディング名は、
+テンプレートの特殊タグ&lt;HTML_ENCODING&gt;を使って、
+HTMLに出力することもできます。
+同梱しているテンプレートのheader.txtファイルを参照してください。
 </p>
 
-<h2 class="section"><a name="theme" id="theme">�e�[�}�쐬</a></h2>
+<h2 class="section"><a name="theme" id="theme">テーマ作成</a></h2>
 
-<p>KissReader�ł́A
-�e�[�}���C�����邱�ƂŁA�y�[�W�f�U�C�������R�ɕύX�ł��܂��B
-</p><p>�A�[�J�C�u�t�@�C���ɂ́A
-default�e�[�}��tight�e�[�}��2����������Ă��܂��̂ŁA
-��������ɂ��ďC������̂��悢�ł��傤�B
-</p><p><em>default�e�[�}</em>�́ARSS�̖{����HTML�Ɋ܂߂�悤�ɍ���Ă��܂��B
-���ʂ͂�������g���܂��B
-����ɑ΂���<em>tight�e�[�}</em>��RSS�̃^�C�g���������ł��邾���ȃX�y�[�X��
-�\������悤�ɍ���Ă��܂��B�j���[�X�T�C�g�ȂǁA�^�C�g���ɏ\���ȏ�񂪏���Ă���T�C�g��
-���񂷂�ꍇ�ɂ͂�����̃e�[�}���֗��ł��B
-</p><p>�e�e�[�}�́A�ȉ��̃t�@�C���Q����Ȃ��Ă��܂��B
+<p>KissReaderでは、
+テーマを修正することで、ページデザインを自由に変更できます。
+</p><p>アーカイブファイルには、
+defaultテーマとtightテーマの2つが同梱されていますので、
+これを元にして修正するのがよいでしょう。
+</p><p><em>defaultテーマ</em>は、RSSの本文もHTMLに含めるように作られています。
+普通はこちらを使います。
+それに対して<em>tightテーマ</em>はRSSのタイトルだけをできるだけ省スペースで
+表示するように作られています。ニュースサイトなど、タイトルに十分な情報が乗っているサイトを
+巡回する場合にはこちらのテーマが便利です。
+</p><p>各テーマは、以下のファイル群からなっています。
 </p>
 <ul><li>
-theme�f�B���N�g���ȉ��ɂ���e���v���[�g�t�@�C��
-<pre class="display">theme/�e�[�}��/index.txt        �쐬����HTML�̈ꗗ�y�[�W�̃e���v���[�g�ł��B
-theme/�e�[�}��/session.txt      ����̎��s�ō����HTML�y�[�W�̃e���v���[�g�ł��B
-theme/�e�[�}��/header.txt       index.txt, session.txt����Q�Ƃ����w�b�_�����ł��B
-theme/�e�[�}��/footer.txt       index.txt, session.txt����Q�Ƃ����t�b�^�����ł��B
+themeディレクトリ以下にあるテンプレートファイル
+<pre class="display">theme/テーマ名/index.txt        作成したHTMLの一覧ページのテンプレートです。
+theme/テーマ名/session.txt      毎回の実行で作られるHTMLページのテンプレートです。
+theme/テーマ名/header.txt       index.txt, session.txtから参照されるヘッダ部分です。
+theme/テーマ名/footer.txt       index.txt, session.txtから参照されるフッタ部分です。
 </pre>
 </li>
 <li>
-css�f�B���N�g���ȉ��ɂ���X�^�C���V�[�g
-<pre class="display">css/�e�[�}��.css                header.txt����Q�Ƃ����X�^�C���V�[�g�ł��B
+cssディレクトリ以下にあるスタイルシート
+<pre class="display">css/テーマ名.css                header.txtから参照されるスタイルシートです。
 </pre>
-</li></ul><p>�����̃e�[�}�����ɂ́A
-theme�f�B���N�g���ȉ��Ɏ����̃e�[�}�f�B���N�g�������A
-������ theme/default �̓��e�����ׂăR�s�[���A������C������Ƃ悢�ł��傤�B
-�ʓ|�ȂƂ��ɂ́Atheme/default�̉��̃t�@�C���𒼐ڂ������Ă����܂��܂���B
-</p><p>KissReader�͓��Ɏw�肪�Ȃ����default�e�[�}���g���܂��B
-���邢�� -t �I�v�V�����ŕʂ̃e�[�}���w�肷�邱�Ƃ��ł��܂��B
-</p><p>�e�[�}�����ۂɗ��p�ł������^�O���ȉ��Ɏ����܂��B
-KissReader�𓮂����ƁA���̃^�O�������I�ɒu������܂��B
-</p><p>KissReader�̃e�[�}�́AHTML::Template���W���[���̋@�\�𗘗p���Ă��܂��B
+</li></ul><p>自分のテーマを作るには、
+themeディレクトリ以下に自分のテーマディレクトリを作り、
+そこに theme/default の内容をすべてコピーし、それを修正するとよいでしょう。
+面倒なときには、theme/defaultの下のファイルを直接いじってもかまいません。
+</p><p>KissReaderは特に指定がなければdefaultテーマを使います。
+あるいは -t オプションで別のテーマを指定することもできます。
+</p><p>テーマを作る際に利用できる特殊タグを以下に示します。
+KissReaderを動かすと、このタグが自動的に置換されます。
+</p><p>KissReaderのテーマは、HTML::Templateモジュールの機能を利用しています。
 </p>
 
-<h3 class="subsection"><a name="theme_common" id="theme_common">����</a></h3>
+<h3 class="subsection"><a name="theme_common" id="theme_common">共通</a></h3>
 
-<pre class="display">&lt;INCLUDE �t�@�C����&gt;
-    �t�@�C���̓��e����荞�ނƂ��Ɏg���܂��B
-    �w�b�_�E�t�b�^�Ȃǂ����ʉ��������Ƃ��Ɏg���܂��B
+<pre class="display">&lt;INCLUDE ファイル名&gt;
+    ファイルの内容を取り込むときに使います。
+    ヘッダ・フッタなどを共通化したいときに使います。
 
-&lt;LOOP ���O&gt;
+&lt;LOOP 名前&gt;
     ...
 &lt;/LOOP&gt;
-    �J��Ԃ��������s���Ƃ��Ɏg���܂��B
-    �u���O�v�̂Ƃ���ɂ�HTML_LIST�܂���SITE_LIST���w�肵�܂��B
+    繰り返し処理を行うときに使います。
+    「名前」のところにはHTML_LISTまたはSITE_LISTを指定します。
 
-&lt;IF ���O&gt;
+&lt;IF 名前&gt;
     ...
 &lt;ELSE&gt;
     ...
 &lt;/IF&gt;
-    �����������s���Ƃ��Ɏg���܂��B
-    &lt;ELSE&gt;�͏ȗ��ł��܂��B
-    �u���O�v�̂Ƃ���ɂ́ASITE_LIST, ERROR_RSS_LIST, DEBUG_OUTPUT���w�肵�܂��B
+    条件処理を行うときに使います。
+    &lt;ELSE&gt;は省略できます。
+    「名前」のところには、SITE_LIST, ERROR_RSS_LIST, DEBUG_OUTPUTを指定します。
 
 &lt;HTML_ENCODING&gt;
-    �o�͂̃G���R�[�f�B���O�ɂȂ�܂��B
-    �f�t�H���g��UTF-8�ŁA-e�I�v�V�����ŕύX�ł��܂��B
+    出力のエンコーディングになります。
+    デフォルトはUTF-8で、-eオプションで変更できます。
 
 &lt;DEBUG_OUTPUT&gt;
-    -d�I�v�V�����������Ƃ��̃f�o�b�O�o�͂ɂȂ�܂��B
-    ���s�ŋ�؂���̂�&lt;pre&gt;...&lt;/pre&gt;�ň͂ޕK�v������܂��B
+    -dオプションをつけたときのデバッグ出力になります。
+    改行で区切られるので&lt;pre&gt;...&lt;/pre&gt;で囲む必要があります。
 
 &lt;DRIVER_VERSION&gt;
-    KissReader�̃o�[�W�����ԍ��ɂȂ�܂��B
+    KissReaderのバージョン番号になります。
 </pre>
 
-<h3 class="subsection"><a name="theme_index" id="theme_index">index.txt�Ŏg������</a></h3>
-<p>�e���v���[�g�t�@�C����index.txt�ł͈ȉ��̓���^�O���g���܂��B
+<h3 class="subsection"><a name="theme_index" id="theme_index">index.txtで使うもの</a></h3>
+<p>テンプレートファイルのindex.txtでは以下の特殊タグが使えます。
 </p>
 <pre class="display">&lt;LOOP HTML_LIST&gt;
     &lt;HTML_LINK&gt;
     &lt;HTML_TITLE&gt;
     &lt;HTML_SIZE&gt;
 &lt;/LOOP&gt;
-    HTML�t�@�C���̃��X�g���\�����܂��B
+    HTMLファイルのリストを構成します。
 </pre>
 
 <pre class="display">&lt;HTML_LINK&gt;
-    HTML�t�@�C����URL�ɂȂ�܂��B
-    ���ۂ�HTML�̃t�@�C�����ł��B
+    HTMLファイルのURLになります。
+    実際はHTMLのファイル名です。
 
 &lt;HTML_TITLE&gt;
-    HTML�t�@�C���̃^�C�g���ɂȂ�܂��B
-    ���������ɍ���܂��B
+    HTMLファイルのタイトルになります。
+    日時を元に作られます。
 
 &lt;HTML_SIZE&gt;
-    HTML�t�@�C���̑傫���ɂȂ�܂��B
+    HTMLファイルの大きさになります。
 </pre>
 
-<h3 class="subsection"><a name="theme_session" id="theme_session">session.txt�Ŏg������</a></h3>
-<p>�e���v���[�g�t�@�C����session.txt�ł͈ȉ��̓���^�O���g���܂��B
-</p><p>�T�C�g�̃��X�g�ƋL���̃��X�g���d���[�v�ňȉ��̂悤�ɍ\�����܂��B
+<h3 class="subsection"><a name="theme_session" id="theme_session">session.txtで使うもの</a></h3>
+<p>テンプレートファイルのsession.txtでは以下の特殊タグが使えます。
+</p><p>サイトのリストと記事のリストを二重ループで以下のように構成します。
 </p>
 <pre class="display">&lt;LOOP SITE_LIST&gt;
     &lt;SITE_ID&gt;
@@ -705,240 +705,240 @@ KissReader�𓮂����ƁA���̃^�O�������I�ɒu������܂��B
     &lt;/LOOP&gt;
 &lt;/LOOP&gt;
 </pre>
-<p>�X�̃^�O�̈Ӗ��͈ȉ��̂悤�ɂȂ�܂��B
+<p>個々のタグの意味は以下のようになります。
 </p>
 <pre class="display">&lt;SITE_ID&gt;
-    ���̃T�C�g��ID�ɂȂ�܂��B
-    URL��MD5�l�B
+    そのサイトのIDになります。
+    URLのMD5値。
 
 &lt;SITE_TITLE&gt;
-    ���̃T�C�g�̃^�C�g���ɂȂ�܂��B
+    そのサイトのタイトルになります。
 
 &lt;SITE_LINK&gt;
-    ���̃T�C�g��URL�ɂȂ�܂��B
+    そのサイトのURLになります。
 
 &lt;SITE_ID&gt;
-    ���̃T�C�g��RSS��MD5�l�ɂȂ�܂��B
+    そのサイトのRSSのMD5値になります。
 
 &lt;SITE_RSS&gt;
-    ���̃T�C�g��RSS��URL�ɂȂ�܂��B
+    そのサイトのRSSのURLになります。
 
 &lt;SITE_DESCRIPTION&gt;
-    ���̃T�C�g�̊T�v�ɂȂ�܂��B
+    そのサイトの概要になります。
 
 &lt;ITEM_LINK&gt;
-    �L����URL�ɂȂ�܂��B
+    記事のURLになります。
 
 &lt;ITEM_ID&gt;
-    ���̋L����URL��MD5�l�ɂȂ�܂��B
+    その記事のURLのMD5値になります。
 
 &lt;ITEM_TITLE&gt;
-    �L���̃^�C�g���ɂȂ�܂��B
+    記事のタイトルになります。
 
 &lt;ITEM_DATE&gt;
-    �L���̓��t�ɂȂ�܂��B
+    記事の日付になります。
 
 &lt;ITEM_DESCRIPTION&gt;
-    �L���̊T�v�ɂȂ�܂��B
-    HTML�Ƃ��ĕ\���ł���悤�ɕϊ�����Ă��܂��B
+    記事の概要になります。
+    HTMLとして表示できるように変換されています。
 
 &lt;ITEM_ENCODED&gt;
-    �L���̓��e�ɂȂ�܂��B
-    HTML�Ƃ��ĕ\���ł���悤�ɕϊ�����Ă��܂��B
+    記事の内容になります。
+    HTMLとして表示できるように変換されています。
 
 &lt;ITEM_CONTENT&gt;
-    �L���̊T�v�܂��͓��e�ɂȂ�܂��B
-    ��������Ƃ��ɂ͓��e�ɂȂ�܂��B
-    HTML�Ƃ��ĕ\���ł���悤�ɕϊ�����Ă��܂��B
+    記事の概要または内容になります。
+    両方あるときには内容になります。
+    HTMLとして表示できるように変換されています。
 </pre>
-<p>�G���[���N����RSS��URL�ꗗ�͈ȉ��̂悤�ɂ��č\�����܂��B
+<p>エラーが起きたRSSのURL一覧は以下のようにして構成します。
 </p>
 <pre class="display">&lt;LOOP ERROR_RSS_LIST&gt;
     &lt;ERROR_RSS&gt;
     &lt;ERROR_TYPE&gt;
     &lt;ERROR_MESSAGE&gt;
 &lt;/LOOP&gt;
-    �G���[���N����RSS�̈ꗗ�ɂȂ�܂��B
+    エラーが起きたRSSの一覧になります。
 </pre>
 <pre class="display">&lt;ERROR_RSS&gt;
-    �G���[���N����RSS��URL�ɂȂ�܂��B
+    エラーが起きたRSSのURLになります。
 
 &lt;ERROR_TYPE&gt;
-    �G���[�̎�ނɂȂ�܂��B
+    エラーの種類になります。
 
 &lt;ERROR_MESSAGE&gt;
-    �G���[���b�Z�[�W�ɂȂ�܂��B
+    エラーメッセージになります。
 
 &lt;ERROR_RSS_NUM&gt;
-    �G���[���N����RSS�̌��ɂȂ�܂��B
+    エラーが起きたRSSの個数になります。
 </pre>
 
-<h2 class="section"><a name="server_load" id="server_load">�T�[�o�ւ̕��׌y���̂��߂�</a></h2>
-<p>KissReader��RSS�T�[�o�ւ̕��׌y���̂��߂Ɉȉ��̏������s���Ă��܂��B
-</p><p><em>1. �N���p�x</em>
-</p><p>KissReader����x�N������ƁA30���Ԃ͋N���ł��Ȃ��悤�ɂ��Ă���܂��B
-�������A����e�X�g�Ȃǂ̖ړI�ŕp�x���グ��ꍇ�ɔ����āA-D�I�v�V�����ŕύX���\�ł��B
-</p><p><em>2. if-modified-since�w�b�_</em>
-</p><p>HTTP GET���N�G�X�g�𔭍s����ۂɁAif-modified-since�w�b�_�����Ă��܂��B
-����ɂ��Aif-modified-since�w�b�_�����߂���T�[�o��<code class="filename">304 Not Modified</code>��Ԃ����Ƃ��ł��܂��B
-�������A����e�X�g�ɔ����āA-u�I�v�V�����ŋ����I��if-modified-since�w�b�_�����Ȃ��������\�ł��B
+<h2 class="section"><a name="server_load" id="server_load">サーバへの負荷軽減のために</a></h2>
+<p>KissReaderはRSSサーバへの負荷軽減のために以下の処理を行っています。
+</p><p><em>1. 起動頻度</em>
+</p><p>KissReaderを一度起動すると、30分間は起動できないようにしてあります。
+ただし、動作テストなどの目的で頻度を上げる場合に備えて、-Dオプションで変更が可能です。
+</p><p><em>2. if-modified-sinceヘッダ</em>
+</p><p>HTTP GETリクエストを発行する際に、if-modified-sinceヘッダをつけています。
+これにより、if-modified-sinceヘッダを解釈するサーバは<code class="filename">304 Not Modified</code>を返すことができます。
+ただし、動作テストに備えて、-uオプションで強制的にif-modified-sinceヘッダをつけない処理が可能です。
 </p>
-<p>RSS�c�[���ƃg���t�B�b�N�̖��ɂ��ẮA
-���Ƃ��Έȉ��̃T�C�g���Q�Ƃ��Ă��������B
+<p>RSSツールとトラフィックの問題については、
+たとえば以下のサイトを参照してください。
 </p>
 <ul><li>
-<a href="http://www.kanzaki.com/memo/2004/12/09-1">RSS�ƃg���t�B�b�N�̖�� (�_�肳��)</a>
+<a href="http://www.kanzaki.com/memo/2004/12/09-1">RSSとトラフィックの問題 (神崎さん)</a>
 </li></ul>
-<h2 class="section"><a name="history" id="history">�X�V����</a></h2>
+<h2 class="section"><a name="history" id="history">更新履歴</a></h2>
 <ul><li>
-2005�N1��17���AVersion 0.8.0�����[�X�B
+2005年1月17日、Version 0.8.0リリース。
 <ul><li>
-default�e�[�}��JavaScript�ɂ��i�r�Q�[�V�����@�\��ǉ��B
-</li></ul><pre>n --- ���̃T�C�g
-p --- �O�̃T�C�g
-. --- ���݂̃T�C�g
-&lt; --- �擪
-&gt; --- ����
+defaultテーマにJavaScriptによるナビゲーション機能を追加。
+</li></ul><pre>n --- 次のサイト
+p --- 前のサイト
+. --- 現在のサイト
+&lt; --- 先頭
+&gt; --- 末尾
 </pre>
-<p>���̏C���ɂ��Ă͂����ނ炳���
-<a href="http://qootas.org/archives/2005/01/rss_rolling.html">�uRSS Rolling �݂����́v</a>���Q�l�ɂ��܂����B���ӂ��܂��B
+<p>この修正についてはせきむらさんの
+<a href="http://qootas.org/archives/2005/01/rss_rolling.html">「RSS Rolling みたいの」</a>を参考にしました。感謝します。
 </p>
 
 </li>
 <li>
-2004�N12��13���AVersion 0.7.1�����[�X�B
+2004年12月13日、Version 0.7.1リリース。
 <ul><li>
--C�I�v�V�����������Ȃ��o�O���C���B
+-Cオプションが効かないバグを修正。
 </li>
 <li>
-���W���[�����̏C���R��Ȃ����B
+モジュール化の修正漏れなおし。
 </li></ul>
 </li>
 <li>
-2004�N12��13���AVersion 0.7.0�����[�X�B
+2004年12月13日、Version 0.7.0リリース。
 <ul><li>
-���W���[����(Yuki::RSSReader)�B
+モジュール化(Yuki::RSSReader)。
 </li>
 <li>
-DRIVER_VERSION��ǉ��B
+DRIVER_VERSIONを追加。
 </li></ul>
 </li>
 <li>
-2004�N12��10���AVersion 0.6.0�����[�X�B
+2004年12月10日、Version 0.6.0リリース。
 <ul><li>
--D�I�v�V�����������Ă��Ȃ������̂��C���B
+-Dオプションが効いていなかったのを修正。
 </li>
 <li>
-�o�͂���HTML�̃f�t�H���g�G���R�[�f�B���O��UTF-8�ɂ����B
+出力するHTMLのデフォルトエンコーディングをUTF-8にした。
 </li>
 <li>
-�G���R�[�f�B���O���w�肷��-e�I�v�V������ǉ��B
+エンコーディングを指定する-eオプションを追加。
 </li>
 <li>
-HTML_ENCODING��ǉ��B�e���v���[�g���G���R�[�f�B���O��ˑ��ɂ����B
+HTML_ENCODINGを追加。テンプレートもエンコーディング非依存にした。
 </li>
 <li>
-VERSION_NUMBER��ǉ��B
+VERSION_NUMBERを追加。
 </li></ul>
 </li>
 <li>
-2004�N12��9���AVersion 0.5.0�����[�X�B
+2004年12月9日、Version 0.5.0リリース。
 <ul><li>
-last-modified�̃`�F�b�N�������C���B
+last-modifiedのチェック部分を修正。
 </li>
 <li>
--D�I�v�V�����ǉ��B
+-Dオプション追加。
 </li></ul>
 </li>
 <li>
-2004�N12��7���AVersion 0.4.0�����[�X�B
+2004年12月7日、Version 0.4.0リリース。
 <ul><li>
-�h�L�������g�����������B
+ドキュメントを少し整理。
 </li>
 <li>
-DEBUG_OUTPUT�ǉ��B
+DEBUG_OUTPUT追加。
 </li>
 <li>
-�^�O�̓r���ɉ��s������Ƃ��܂��^�O�������ł��Ȃ��o�O�C���B
+タグの途中に改行があるとうまくタグが除去できないバグ修正。
 </li></ul>
 </li>
 <li>
-2004�N12��6���AVersion 0.3.1�����[�X�B
+2004年12月6日、Version 0.3.1リリース。
 <ul><li>
-lib/Class/XPath.pm�𓯍��B
+lib/Class/XPath.pmを同梱。
 </li></ul>
 </li>
 <li>
-2004�N12��6���AVersion 0.3.0�����[�X�B
+2004年12月6日、Version 0.3.0リリース。
 <ul><li>
-�S�̂����t�@�N�^�����O�B
+全体をリファクタリング。
 </li>
 <li>
--T�I�v�V����, -y�I�v�V�����ǉ��B
+-Tオプション, -yオプション追加。
 </li></ul>
 </li>
 <li>
-2004�N12��6���AVersion 0.2.2�����[�X�B
+2004年12月6日、Version 0.2.2リリース。
 <ul><li>
-���ڂ���̂Ƃ��ɗ�����o�O���C���B
+項目が空のときに落ちるバグを修正。
 </li>
 <li>
-���ڂ̍X�V��񂪕ۑ�����Ȃ��o�O�̏C���B
+項目の更新情報が保存されないバグの修正。
 </li></ul>
 </li>
 <li>
-2004�N12��5���AVersion 0.2.1�����[�X�B
+2004年12月5日、Version 0.2.1リリース。
 <ul><li>
-�ׂ��ȏC���B
+細かな修正。
 </li></ul>
 </li>
 <li>
-2004�N12��5���AVersion 0.2.0�����[�X�B
+2004年12月5日、Version 0.2.0リリース。
 <ul><li>
-�o�b�`�t�@�C���𓯍��B
+バッチファイルを同梱。
 </li>
 <li>
-���[�U�[�Y�}�j���A���𓯍��B
+ユーザーズマニュアルを同梱。
 </li></ul>
 </li>
 <li>
-2004�N12��5���AVersion 0.1.0�����[�X�B
+2004年12月5日、Version 0.1.0リリース。
 </li>
 <li>
-2004�N12��5���AVersion 0.0.5�����[�X�B
+2004年12月5日、Version 0.0.5リリース。
 </li>
 <li>
-2004�N12��4���AVersion 0.0.4�����[�X�B
+2004年12月4日、Version 0.0.4リリース。
 </li>
 <li>
-2004�N12��4���AVersion 0.0.3�����[�X�B
+2004年12月4日、Version 0.0.3リリース。
 </li>
 <li>
-2004�N12��4���AVersion 0.0.2�����[�X�B
+2004年12月4日、Version 0.0.2リリース。
 </li>
 <li>
-2004�N12��3���AVersion 0.0.1�����[�X�B
+2004年12月3日、Version 0.0.1リリース。
 </li>
 <li>
-2004�N12��2���AVersion 0.0.0�����[�X�B
+2004年12月2日、Version 0.0.0リリース。
 </li>
 <li>
-2004�N12��2���A�����J�n�B
+2004年12月2日、準備開始。
 </li></ul>
-<h2 class="section"><a name="links" id="links">�֘A�����N</a></h2>
+<h2 class="section"><a name="links" id="links">関連リンク</a></h2>
 <ul>
 <li>
-<a href="http://www.kanzaki.com/docs/sw/rss.html">RSS -- �T�C�g���̗v��ƌ��J (�_�肳��)</a>
+<a href="http://www.kanzaki.com/docs/sw/rss.html">RSS -- サイト情報の要約と公開 (神崎さん)</a>
 </li>
 <li>
-<a href="https://metacpan.org/author/TIMA">XML::RSS::Parser�̍��, CPAN�̃y�[�W</a>
+<a href="https://metacpan.org/author/TIMA">XML::RSS::Parserの作者, CPANのページ</a>
 </li></ul>
 </div> <!-- class_body -->
 
 <div class="footer">
 <hr />
 <p>
-(C) 2004 ����_<br />
+(C) 2004 結城浩<br />
 <a href="http://www.hyuki.com/">http://www.hyuki.com/</a><br />
 <br />
 </p>
