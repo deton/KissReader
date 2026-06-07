@@ -92,11 +92,6 @@ a[name]:hover {
 .navi {
     text-align: center;
 }
-.pathnavigation {
-    color: black;
-    padding: .3em 0 .3em .5em;
-    background-color: #ccff99;
-}
 strong.here {
     color: black;
     background-color: transparent;
@@ -164,11 +159,6 @@ strong {
     <title>KissReaderユーザーズマニュアル</title>
 </head>
 <body>
-<div class="pathnavigation">
-    <a title="結城浩Webページトップ" href="http://www.hyuki.com/">ホーム</a> ＞
-    <a href="http://www.hyuki.com/kissreader/">KissReader</a> ＞
-    <strong class="here">KissReaderユーザーズマニュアル</strong>
-</div>
 <div class="titles">
     <h1 class="title">KissReaderユーザーズマニュアル</h1>
     <p class="author">結城浩</p>
@@ -176,8 +166,6 @@ strong {
 <p class="summary">
 KissReaderのユーザーズマニュアルです。
 このマニュアルは、配布ファイルにも同梱されています。
-最新版は
-<a href="http://www.hyuki.com/kissreader/manual.html">「KissReaderのユーザーズマニュアル（最新版）」</a>にあります。
 </p>
 
 <div class="body"> <!-- class_body -->
@@ -185,9 +173,6 @@ KissReaderのユーザーズマニュアルです。
 <h2 class="section"><a name="mokuji" id="mokuji">目次</a></h2>
 <ul><li>
 <a href="#intro">はじめに</a>
-</li>
-<li>
-<a href="#download">最新版のダウンロード</a>
 </li>
 <li>
 <a href="#requirement">必要なもの</a>
@@ -278,24 +263,12 @@ RSSのURLをさくさく登録・コメントアウトしたいという人、
 GUIでなきゃやだという人には不向きです。
 </p><p>KissReaderはフリーソフトウェアです。
 ライセンスはPerlと同じです。
-</p><p>KissReaderをお使いになってみて、
-ご感想やご意見などがありましたら、
-どんなことでも構いませんので、
-ぜひ
-<a href="http://www.hyuki.com/kissreader/#feed">フィードバック</a>をお願いいたします。
 </p>
 
-<h2 class="section"><a name="download" id="download">最新版のダウンロード</a></h2>
-<p>最新版のKissReaderは、結城浩のWebサイトからダウンロードできます。
-</p>
-<ul><li>
-<a href="http://www.hyuki.com/kissreader/#download">KissReaderのダウンロード</a>
-</li></ul>
 <h2 class="section"><a name="requirement" id="requirement">必要なもの</a></h2>
 
 <p>結城はWindowsの場合しか試していません。
-他の環境で動作した方がいらっしゃいましたら、
-<a href="http://www.hyuki.com/kissreader/#feed">ぜひご連絡ください。</a></p>
+</p>
 <ul><li>
 Windowsの場合
 <ul><li>
@@ -326,11 +299,10 @@ ATOMでは動作は確認できていません。
 </li></ul>
 <h2 class="section"><a name="install" id="install">インストールと動作テスト</a></h2>
 <p>0. <a href="#requirement">必要なもの</a>を用意します。
-</p><p>1. <a href="#download">ダウンロード</a>したzipファイルを展開します。
+</p><p>1. ダウンロードしたzipファイルを展開します。
 </p><p>2. 展開すると<code class="filename"> kissXXX </code>というディレクトリが作られます。XXXはバージョン番号です。
 </p><p>3. <code class="filename"> kissXXX </code>のディレクトリに移動します。そこに<code class="filename">kissreader.pl</code>と<code class="filename">url.txt</code>があります。
 </p><p>4. コマンドラインから <em> <code class="filename"> perl kissreader.pl url.txt </code> </em> を実行します。
-これで「結城浩の日記」と「www.textfile.org」という2サイトのRSSを取得しにいきます。
 </p>
 <blockquote class="display"><pre>&gt; <em>perl kissreader.pl url.txt</em>
 Reading (1/2) http://www.hyuki.com/diary/rss
@@ -408,9 +380,8 @@ theme/tight/session.txt
 <pre class="display">#
 # KissReader Sample url.txt
 #
-http://www.hyuki.com/diary/rss
-http://www.hyuki.com/tf/?rss
-# http://slashdot.jp/slashdot.rss
+https://internet.watch.impress.co.jp/data/rss/1.0/iw/feed.rdf
+# https://ascii.jp/rss.xml
 </pre>
 
 <h3 class="subsection"><a name="usage_command" id="usage_command">コマンドライン</a></h3>
@@ -955,20 +926,12 @@ lib/Class/XPath.pmを同梱。
 2004年12月2日、準備開始。
 </li></ul>
 <h2 class="section"><a name="links" id="links">関連リンク</a></h2>
-<ul><li>
-<a href="http://www.hyuki.com/kissreader/#feed">KissReaderの感想・バグ報告・意見など</a>
-</li>
+<ul>
 <li>
 <a href="http://www.kanzaki.com/docs/sw/rss.html">RSS -- サイト情報の要約と公開 (神崎さん)</a>
 </li>
 <li>
-<a href="http://homepage3.nifty.com/hippo2000/perltips/xml/xmlenc.htm">Perl XMLでencoding='Shift_JIS'や'euc-jp'を使う (hippo2000さん)</a>
-</li>
-<li>
-<a href="http://www.timaoutloud.org/">tima thinking outloud (XML::RSS::Parserの作者)</a>
-</li>
-<li>
-<a href="http://search.cpan.org/~tima/">XML::RSS::Parserの作者, CPANのページ</a>
+<a href="https://metacpan.org/author/TIMA">XML::RSS::Parserの作者, CPANのページ</a>
 </li></ul>
 </div> <!-- class_body -->
 
@@ -977,8 +940,7 @@ lib/Class/XPath.pmを同梱。
 <p>
 (C) 2004 結城浩<br />
 <a href="http://www.hyuki.com/">http://www.hyuki.com/</a><br />
-<a href="http://www.hyuki.com/kissreader/manual.html">http://www.hyuki.com/kissreader/manual.html</a><br />
-<a href="http://www.hyuki.com/kissreader/#feed">KissReaderの感想・バグ報告・意見など</a><br />
+<br />
 </p>
 </div>
 </body>
