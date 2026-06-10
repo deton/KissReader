@@ -55,7 +55,7 @@ my %cmd_opt = (
 $Getopt::Std::STANDARD_HELP_VERSION = 1;
 if (not getopts("duFCs:t:a:o:x:y:T:D:e:", \%cmd_opt)) {
     print "Unknown option.\n";
-    exit(0);
+    exit(1);
 }
 
 # Create reader.
@@ -91,7 +91,7 @@ $reader->clear_status_file();
 my $minutes = $reader->check_duration();
 if ($minutes) {
     print "Try -D0 option if you couldn't wait.\n";
-    exit(0);
+    exit(2);
 }
 
 # Read URL.
@@ -100,12 +100,12 @@ unless ($filename) {
     print "No filename is given.\n";
     print "Usage: perl kissreader.pl [options] url.txt\n";
     print "To see options: perldoc kissreader.pl\n";
-    exit(0);
+    exit(3);
 }
 
 unless (open(FILE, $filename)) {
     print "$!: $filename\n";
-    exit(0);
+    exit(4);
 }
 
 while (<FILE>) {
@@ -118,8 +118,9 @@ close(FILE);
 
 # Run.
 my $site_num = $reader->run();
-sleep(3);
-exit($site_num);
+#sleep(3);
+#exit($site_num);
+exit(0);
 
 # Show version message. This is called by getopts.
 sub VERSION_MESSAGE() {
