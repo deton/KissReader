@@ -5,7 +5,7 @@ use strict;
 use Encode;
 use File::Path;
 use Data::Dumper;
-use LWP::UserAgent;
+use LWP::UserAgent::Determined;
 use HTTP::Request::Common;
 use HTTP::Status;
 use HTML::Template;
@@ -160,7 +160,7 @@ sub execute($) {
     my @channel;
 
     # Create user agent.
-    $self->{user_agent} = LWP::UserAgent->new(
+    $self->{user_agent} = LWP::UserAgent::Determined->new(
         agent => $self->{agent},
         timeout => $self->{timeout},
     );
